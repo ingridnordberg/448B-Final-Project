@@ -1,0 +1,1707 @@
+[
+  {
+    "id": "Humira(Cf) Pen_AbbvieUSLLC",
+    "name": "Humira(Cf) Pen",
+    "manufacturer": "Abbvie US LLC",
+    "genericName": "Adalimumab",
+    "isOutlier": false,
+    "totalSpending2023": 4204799824.2,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 370794.502,
+        "price": 2527.0748947
+      },
+      {
+        "year": 2020,
+        "volume": 645748.212,
+        "price": 2714.0479766
+      },
+      {
+        "year": 2021,
+        "volume": 902619.344,
+        "price": 2980.2955206
+      },
+      {
+        "year": 2022,
+        "volume": 1087364.6,
+        "price": 3294.2898943
+      },
+      {
+        "year": 2023,
+        "volume": 1157781.55,
+        "price": 3669.055497
+      }
+    ]
+  },
+  {
+    "id": "Biktarvy_GileadSciences",
+    "name": "Biktarvy",
+    "manufacturer": "Gilead Sciences",
+    "genericName": "Bictegrav/Emtricit/Tenofov Ala",
+    "isOutlier": false,
+    "totalSpending2023": 3162167508.1,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 11005275.0,
+        "price": 100.6720527
+      },
+      {
+        "year": 2020,
+        "volume": 17242240.0,
+        "price": 104.88853422
+      },
+      {
+        "year": 2021,
+        "volume": 21295291.0,
+        "price": 109.29136404
+      },
+      {
+        "year": 2022,
+        "volume": 23501988.0,
+        "price": 117.05758702
+      },
+      {
+        "year": 2023,
+        "volume": 25804895.3,
+        "price": 122.54146064
+      }
+    ]
+  },
+  {
+    "id": "Trulicity_EliLilly&Co.",
+    "name": "Trulicity",
+    "manufacturer": "Eli Lilly & Co.",
+    "genericName": "Dulaglutide",
+    "isOutlier": false,
+    "totalSpending2023": 2867003543.7,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 944104.0,
+        "price": 370.44671354
+      },
+      {
+        "year": 2020,
+        "volume": 2669048.5,
+        "price": 229.22184716
+      },
+      {
+        "year": 2021,
+        "volume": 3153200.703,
+        "price": 367.36327502
+      },
+      {
+        "year": 2022,
+        "volume": 8473288.05,
+        "price": 299.93537618
+      },
+      {
+        "year": 2023,
+        "volume": 6974854.679,
+        "price": 417.30331628
+      }
+    ]
+  },
+  {
+    "id": "Ozempic_NovoNordisk",
+    "name": "Ozempic",
+    "manufacturer": "Novo Nordisk",
+    "genericName": "Semaglutide",
+    "isOutlier": false,
+    "totalSpending2023": 2085485949.3,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 330888.515,
+        "price": 417.90439832
+      },
+      {
+        "year": 2020,
+        "volume": 737868.875,
+        "price": 416.31980125
+      },
+      {
+        "year": 2021,
+        "volume": 1293382.241,
+        "price": 427.53063614
+      },
+      {
+        "year": 2022,
+        "volume": 2459808.75,
+        "price": 440.11017936
+      },
+      {
+        "year": 2023,
+        "volume": 6545633.225,
+        "price": 334.42692024
+      }
+    ]
+  },
+  {
+    "id": "Jardiance_BoehringerIng.",
+    "name": "Jardiance",
+    "manufacturer": "Boehringer Ing.",
+    "genericName": "Empagliflozin",
+    "isOutlier": false,
+    "totalSpending2023": 1850522495.3,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 17395165.266,
+        "price": 15.995075664
+      },
+      {
+        "year": 2020,
+        "volume": 27384267.742,
+        "price": 16.846521723
+      },
+      {
+        "year": 2021,
+        "volume": 43962857.22,
+        "price": 17.636778727
+      },
+      {
+        "year": 2022,
+        "volume": 67384107.836,
+        "price": 18.506371509
+      },
+      {
+        "year": 2023,
+        "volume": 96532766.382,
+        "price": 19.171595952
+      }
+    ]
+  },
+  {
+    "id": "Stelara*_JanssenBiotech*",
+    "name": "Stelara*",
+    "manufacturer": "Janssen Biotech*",
+    "genericName": "Ustekinumab",
+    "isOutlier": false,
+    "totalSpending2023": 1707876269.4,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 113156.4,
+        "price": 19892.979047
+      },
+      {
+        "year": 2020,
+        "volume": 149868.736,
+        "price": 20882.828439
+      },
+      {
+        "year": 2021,
+        "volume": 198824.823,
+        "price": 22015.893573
+      },
+      {
+        "year": 2022,
+        "volume": 243652.785,
+        "price": 23238.436929
+      },
+      {
+        "year": 2023,
+        "volume": 241019.375,
+        "price": 24267.002783
+      }
+    ]
+  },
+  {
+    "id": "Invega Sustenna_JanssenPharm.",
+    "name": "Invega Sustenna",
+    "manufacturer": "Janssen Pharm.",
+    "genericName": "Paliperidone Palmitate",
+    "isOutlier": false,
+    "totalSpending2023": 1664658924.1,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 612828.103,
+        "price": 1716.3049753
+      },
+      {
+        "year": 2020,
+        "volume": 651092.872,
+        "price": 1788.0191541
+      },
+      {
+        "year": 2021,
+        "volume": 690601.646,
+        "price": 1867.3422147
+      },
+      {
+        "year": 2022,
+        "volume": 734933.629,
+        "price": 1984.3148666
+      },
+      {
+        "year": 2023,
+        "volume": 782391.197,
+        "price": 2126.7215764
+      }
+    ]
+  },
+  {
+    "id": "Trikafta_VertexPharmace",
+    "name": "Trikafta",
+    "manufacturer": "Vertex Pharmace",
+    "genericName": "Elexacaftor/Tezacaftor/IVacaft",
+    "isOutlier": false,
+    "totalSpending2023": 1496213661.2,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 188626.0,
+        "price": 278.73278525
+      },
+      {
+        "year": 2020,
+        "volume": 2898753.0,
+        "price": 279.3560058
+      },
+      {
+        "year": 2021,
+        "volume": 3855894.0,
+        "price": 283.01426957
+      },
+      {
+        "year": 2022,
+        "volume": 4833439.0,
+        "price": 296.48673149
+      },
+      {
+        "year": 2023,
+        "volume": 4945414.0,
+        "price": 305.6612381
+      }
+    ]
+  },
+  {
+    "id": "Vyvanse_TakedaPharmace",
+    "name": "Vyvanse",
+    "manufacturer": "Takeda Pharmace",
+    "genericName": "Lisdexamfetamine Dimesylate",
+    "isOutlier": false,
+    "totalSpending2023": 1395192924.1,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 105884627.42,
+        "price": 9.7610061903
+      },
+      {
+        "year": 2020,
+        "volume": 99728935.775,
+        "price": 10.341502517
+      },
+      {
+        "year": 2021,
+        "volume": 106497363.29,
+        "price": 10.80822344
+      },
+      {
+        "year": 2022,
+        "volume": 112366743.58,
+        "price": 11.344670175
+      },
+      {
+        "year": 2023,
+        "volume": 116793434.0,
+        "price": 11.945750962
+      }
+    ]
+  },
+  {
+    "id": "Vraylar_AllerganInc.",
+    "name": "Vraylar",
+    "manufacturer": "Allergan Inc.",
+    "genericName": "Cariprazine HCl",
+    "isOutlier": false,
+    "totalSpending2023": 1207513544.3,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 7530071.0,
+        "price": 38.834088416
+      },
+      {
+        "year": 2020,
+        "volume": 12970515.5,
+        "price": 39.432355763
+      },
+      {
+        "year": 2021,
+        "volume": 16511020.0,
+        "price": 40.611014905
+      },
+      {
+        "year": 2022,
+        "volume": 20487350.8,
+        "price": 41.8329744
+      },
+      {
+        "year": 2023,
+        "volume": 27445562.995,
+        "price": 43.997913293
+      }
+    ]
+  },
+  {
+    "id": "Eliquis_BMSPrimarycare",
+    "name": "Eliquis",
+    "manufacturer": "BMS Primarycare",
+    "genericName": "Apixaban",
+    "isOutlier": false,
+    "totalSpending2023": 1184415410.0,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 54542597.087,
+        "price": 7.3488225666
+      },
+      {
+        "year": 2020,
+        "volume": 76366770.687,
+        "price": 7.7214578168
+      },
+      {
+        "year": 2021,
+        "volume": 101274706.99,
+        "price": 8.1657887296
+      },
+      {
+        "year": 2022,
+        "volume": 118449508.78,
+        "price": 8.6781301478
+      },
+      {
+        "year": 2023,
+        "volume": 130239943.51,
+        "price": 9.0963038654
+      }
+    ]
+  },
+  {
+    "id": "Dupixent Pen_Sanofi-Aventis",
+    "name": "Dupixent Pen",
+    "manufacturer": "Sanofi-Aventis",
+    "genericName": "Dupilumab",
+    "isOutlier": false,
+    "totalSpending2023": 1082354211.9,
+    "points": [
+      {
+        "year": 2020,
+        "volume": 13390.0,
+        "price": 765.72581703
+      },
+      {
+        "year": 2021,
+        "volume": 235883.86,
+        "price": 790.99371513
+      },
+      {
+        "year": 2022,
+        "volume": 632117.902,
+        "price": 866.335739
+      },
+      {
+        "year": 2023,
+        "volume": 1185145.82,
+        "price": 951.1599143
+      }
+    ]
+  },
+  {
+    "id": "Suboxone_IndiviorInc.",
+    "name": "Suboxone",
+    "manufacturer": "Indivior Inc.",
+    "genericName": "Buprenorphine HCl/Naloxone HCl",
+    "isOutlier": false,
+    "totalSpending2023": 974920632.52,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 92206061.866,
+        "price": 8.9523209946
+      },
+      {
+        "year": 2020,
+        "volume": 92164510.522,
+        "price": 9.4995815435
+      },
+      {
+        "year": 2021,
+        "volume": 104389748.32,
+        "price": 9.4224505213
+      },
+      {
+        "year": 2022,
+        "volume": 108050825.18,
+        "price": 9.3692002861
+      },
+      {
+        "year": 2023,
+        "volume": 105056092.81,
+        "price": 9.4197317136
+      }
+    ]
+  },
+  {
+    "id": "Hemlibra_Genentech,Inc.",
+    "name": "Hemlibra",
+    "manufacturer": "Genentech, Inc.",
+    "genericName": "Emicizumab-Kxwh",
+    "isOutlier": true,
+    "totalSpending2023": 927695215.68,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 26159.204,
+        "price": 12234.605476
+      },
+      {
+        "year": 2020,
+        "volume": 40067.912,
+        "price": 12613.843682
+      },
+      {
+        "year": 2021,
+        "volume": 51387.997,
+        "price": 13190.136111
+      },
+      {
+        "year": 2022,
+        "volume": 61995.844,
+        "price": 13641.340049
+      },
+      {
+        "year": 2023,
+        "volume": 73120.989,
+        "price": 12855.35855
+      }
+    ]
+  },
+  {
+    "id": "Symbicort_Astrazeneca",
+    "name": "Symbicort",
+    "manufacturer": "Astrazeneca",
+    "genericName": "Budesonide/Formoterol Fumarate",
+    "isOutlier": false,
+    "totalSpending2023": 914050481.91,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 20033326.75,
+        "price": 32.855153606
+      },
+      {
+        "year": 2020,
+        "volume": 15051143.741,
+        "price": 33.798825974
+      },
+      {
+        "year": 2021,
+        "volume": 18131311.957,
+        "price": 34.827669143
+      },
+      {
+        "year": 2022,
+        "volume": 20195715.163,
+        "price": 35.394997118
+      },
+      {
+        "year": 2023,
+        "volume": 25416279.95,
+        "price": 35.943252249
+      }
+    ]
+  },
+  {
+    "id": "Lantus Solostar_Sanofi-Aventis",
+    "name": "Lantus Solostar",
+    "manufacturer": "Sanofi-Aventis",
+    "genericName": "Insulin Glargine,Hum.Rec.Anlog",
+    "isOutlier": false,
+    "totalSpending2023": 900460253.77,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 18201629.65,
+        "price": 27.862021685
+      },
+      {
+        "year": 2020,
+        "volume": 26976629.455,
+        "price": 27.736303469
+      },
+      {
+        "year": 2021,
+        "volume": 34090099.585,
+        "price": 27.661387147
+      },
+      {
+        "year": 2022,
+        "volume": 38222540.823,
+        "price": 25.341035461
+      },
+      {
+        "year": 2023,
+        "volume": 31751478.796,
+        "price": 28.359631989
+      }
+    ]
+  },
+  {
+    "id": "Enbrel Sureclick_Amgen",
+    "name": "Enbrel Sureclick",
+    "manufacturer": "Amgen",
+    "genericName": "Etanercept",
+    "isOutlier": false,
+    "totalSpending2023": 854166394.28,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 379893.947,
+        "price": 1273.5693887
+      },
+      {
+        "year": 2020,
+        "volume": 382319.94,
+        "price": 1337.5710178
+      },
+      {
+        "year": 2021,
+        "volume": 436085.134,
+        "price": 1435.2941592
+      },
+      {
+        "year": 2022,
+        "volume": 477353.58,
+        "price": 1557.7836564
+      },
+      {
+        "year": 2023,
+        "volume": 505720.06,
+        "price": 1689.010308
+      }
+    ]
+  },
+  {
+    "id": "Abilify Maintena_OtsukaAmerica",
+    "name": "Abilify Maintena",
+    "manufacturer": "Otsuka America",
+    "genericName": "Aripiprazole",
+    "isOutlier": false,
+    "totalSpending2023": 786232036.53,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 223131.394,
+        "price": 2070.4965398
+      },
+      {
+        "year": 2020,
+        "volume": 249763.545,
+        "price": 2091.5593858
+      },
+      {
+        "year": 2021,
+        "volume": 268978.986,
+        "price": 2190.2643705
+      },
+      {
+        "year": 2022,
+        "volume": 293437.794,
+        "price": 2317.0873803
+      },
+      {
+        "year": 2023,
+        "volume": 319295.543,
+        "price": 2462.3149158
+      }
+    ]
+  },
+  {
+    "id": "Keytruda_MerckSharp&D",
+    "name": "Keytruda",
+    "manufacturer": "Merck Sharp & D",
+    "genericName": "Pembrolizumab",
+    "isOutlier": false,
+    "totalSpending2023": 777496145.96,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 427641.44,
+        "price": 922.83540175
+      },
+      {
+        "year": 2020,
+        "volume": 503263.44,
+        "price": 1039.5275334
+      },
+      {
+        "year": 2021,
+        "volume": 563439.41,
+        "price": 1066.8614217
+      },
+      {
+        "year": 2022,
+        "volume": 676869.58,
+        "price": 1120.3662876
+      },
+      {
+        "year": 2023,
+        "volume": 667316.37,
+        "price": 1165.124735
+      }
+    ]
+  },
+  {
+    "id": "Farxiga_Astrazeneca",
+    "name": "Farxiga",
+    "manufacturer": "Astrazeneca",
+    "genericName": "Dapagliflozin Propanediol",
+    "isOutlier": false,
+    "totalSpending2023": 757350264.1,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 4191622.611,
+        "price": 16.037199689
+      },
+      {
+        "year": 2020,
+        "volume": 6588656.0,
+        "price": 16.564003574
+      },
+      {
+        "year": 2021,
+        "volume": 13903382.74,
+        "price": 17.185611772
+      },
+      {
+        "year": 2022,
+        "volume": 25544414.0,
+        "price": 17.793980767
+      },
+      {
+        "year": 2023,
+        "volume": 45525242.2,
+        "price": 16.681662424
+      }
+    ]
+  },
+  {
+    "id": "Dupixent Syringe_Sanofi-Aventis",
+    "name": "Dupixent Syringe",
+    "manufacturer": "Sanofi-Aventis",
+    "genericName": "Dupilumab",
+    "isOutlier": false,
+    "totalSpending2023": 729440058.69,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 236263.583,
+        "price": 783.26061385
+      },
+      {
+        "year": 2020,
+        "volume": 473308.046,
+        "price": 834.36417064
+      },
+      {
+        "year": 2021,
+        "volume": 605192.866,
+        "price": 889.93801793
+      },
+      {
+        "year": 2022,
+        "volume": 683682.281,
+        "price": 964.85762788
+      },
+      {
+        "year": 2023,
+        "volume": 758138.376,
+        "price": 1030.6890875
+      }
+    ]
+  },
+  {
+    "id": "Januvia_MerckSharp&D",
+    "name": "Januvia",
+    "manufacturer": "Merck Sharp & D",
+    "genericName": "Sitagliptin Phosphate",
+    "isOutlier": false,
+    "totalSpending2023": 708432899.91,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 40102565.083,
+        "price": 14.732473435
+      },
+      {
+        "year": 2020,
+        "volume": 37376163.69,
+        "price": 15.360522232
+      },
+      {
+        "year": 2021,
+        "volume": 38109658.153,
+        "price": 16.116485495
+      },
+      {
+        "year": 2022,
+        "volume": 40156332.354,
+        "price": 17.008889574
+      },
+      {
+        "year": 2023,
+        "volume": 39884620.496,
+        "price": 17.762097656
+      }
+    ]
+  },
+  {
+    "id": "Mavyret_AbbvieUSLLC",
+    "name": "Mavyret",
+    "manufacturer": "Abbvie US LLC",
+    "genericName": "Glecaprevir/Pibrentasvir",
+    "isOutlier": false,
+    "totalSpending2023": 692939290.64,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 6315516.001,
+        "price": 158.97928131
+      },
+      {
+        "year": 2020,
+        "volume": 4142169.0,
+        "price": 155.11324102
+      },
+      {
+        "year": 2021,
+        "volume": 4135335.0,
+        "price": 156.41320316
+      },
+      {
+        "year": 2022,
+        "volume": 4324462.0,
+        "price": 154.22487873
+      },
+      {
+        "year": 2023,
+        "volume": 4566774.0,
+        "price": 151.8316642
+      }
+    ]
+  },
+  {
+    "id": "Cosentyx Sensoready (2 Pens)_Novartis",
+    "name": "Cosentyx Sensoready (2 Pens)",
+    "manufacturer": "Novartis",
+    "genericName": "Secukinumab",
+    "isOutlier": false,
+    "totalSpending2023": 650287610.72,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 93620.0,
+        "price": 2489.5615468
+      },
+      {
+        "year": 2020,
+        "volume": 129697.667,
+        "price": 2647.8793523
+      },
+      {
+        "year": 2021,
+        "volume": 158573.016,
+        "price": 2820.7740929
+      },
+      {
+        "year": 2022,
+        "volume": 175165.413,
+        "price": 3080.4179697
+      },
+      {
+        "year": 2023,
+        "volume": 205924.0,
+        "price": 3157.9010252
+      }
+    ]
+  },
+  {
+    "id": "Concerta_JanssenPharm.",
+    "name": "Concerta",
+    "manufacturer": "Janssen Pharm.",
+    "genericName": "Methylphenidate HCl",
+    "isOutlier": false,
+    "totalSpending2023": 591659461.76,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 20586344.0,
+        "price": 11.597524448
+      },
+      {
+        "year": 2020,
+        "volume": 21386343.0,
+        "price": 12.280348898
+      },
+      {
+        "year": 2021,
+        "volume": 32223122.0,
+        "price": 12.462874431
+      },
+      {
+        "year": 2022,
+        "volume": 39522061.0,
+        "price": 12.935492822
+      },
+      {
+        "year": 2023,
+        "volume": 45098207.0,
+        "price": 13.118930057
+      }
+    ]
+  },
+  {
+    "id": "Flovent HFA_Glaxosmithkline",
+    "name": "Flovent HFA",
+    "manufacturer": "Glaxosmithkline",
+    "genericName": "Fluticasone Propionate",
+    "isOutlier": false,
+    "totalSpending2023": 575584013.9,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 34836591.813,
+        "price": 20.419807845
+      },
+      {
+        "year": 2020,
+        "volume": 34780641.49,
+        "price": 20.412392306
+      },
+      {
+        "year": 2021,
+        "volume": 34068298.139,
+        "price": 20.783957876
+      },
+      {
+        "year": 2022,
+        "volume": 29540032.241,
+        "price": 22.022729592
+      },
+      {
+        "year": 2023,
+        "volume": 26161242.402,
+        "price": 21.745299161
+      }
+    ]
+  },
+  {
+    "id": "Latuda_Sunovion-Sumito",
+    "name": "Latuda",
+    "manufacturer": "Sunovion-Sumito",
+    "genericName": "Lurasidone HCl",
+    "isOutlier": false,
+    "totalSpending2023": 563492212.21,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 32372986.302,
+        "price": 41.322821226
+      },
+      {
+        "year": 2020,
+        "volume": 34834708.5,
+        "price": 43.076432023
+      },
+      {
+        "year": 2021,
+        "volume": 36484879.49,
+        "price": 44.874038564
+      },
+      {
+        "year": 2022,
+        "volume": 36577080.31,
+        "price": 47.322906282
+      },
+      {
+        "year": 2023,
+        "volume": 12132370.8,
+        "price": 46.496510553
+      }
+    ]
+  },
+  {
+    "id": "Entresto_Novartis",
+    "name": "Entresto",
+    "manufacturer": "Novartis",
+    "genericName": "Sacubitril/Valsartan",
+    "isOutlier": false,
+    "totalSpending2023": 553435202.04,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 13328655.5,
+        "price": 8.3938485784
+      },
+      {
+        "year": 2020,
+        "volume": 20274118.246,
+        "price": 8.8925944175
+      },
+      {
+        "year": 2021,
+        "volume": 29791684.12,
+        "price": 9.4296312946
+      },
+      {
+        "year": 2022,
+        "volume": 41705975.221,
+        "price": 10.221863228
+      },
+      {
+        "year": 2023,
+        "volume": 51378790.76,
+        "price": 10.773470753
+      }
+    ]
+  },
+  {
+    "id": "Skyrizi Pen_AbbvieUSLLC",
+    "name": "Skyrizi Pen",
+    "manufacturer": "Abbvie US LLC",
+    "genericName": "Risankizumab-Rzaa",
+    "isOutlier": false,
+    "totalSpending2023": 541599055.62,
+    "points": [
+      {
+        "year": 2021,
+        "volume": 2200.0,
+        "price": 17009.304659
+      },
+      {
+        "year": 2022,
+        "volume": 15146.0,
+        "price": 17818.151932
+      },
+      {
+        "year": 2023,
+        "volume": 29411.07,
+        "price": 18414.802849
+      }
+    ]
+  },
+  {
+    "id": "Wegovy_NovoNordisk",
+    "name": "Wegovy",
+    "manufacturer": "Novo Nordisk",
+    "genericName": "Semaglutide",
+    "isOutlier": false,
+    "totalSpending2023": 541318641.59,
+    "points": [
+      {
+        "year": 2021,
+        "volume": 5935.0,
+        "price": 533.47244138
+      },
+      {
+        "year": 2022,
+        "volume": 87019.4,
+        "price": 489.37052271
+      },
+      {
+        "year": 2023,
+        "volume": 1047637.6,
+        "price": 539.52205418
+      }
+    ]
+  },
+  {
+    "id": "Xarelto_JanssenPharm.",
+    "name": "Xarelto",
+    "manufacturer": "Janssen Pharm.",
+    "genericName": "Rivaroxaban",
+    "isOutlier": false,
+    "totalSpending2023": 525414679.2,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 25427589.27,
+        "price": 14.669823119
+      },
+      {
+        "year": 2020,
+        "volume": 28887003.074,
+        "price": 15.070975445
+      },
+      {
+        "year": 2021,
+        "volume": 41002246.179,
+        "price": 12.135220809
+      },
+      {
+        "year": 2022,
+        "volume": 32821610.056,
+        "price": 16.331724784
+      },
+      {
+        "year": 2023,
+        "volume": 32560059.867,
+        "price": 16.849541733
+      }
+    ]
+  },
+  {
+    "id": "Descovy_GileadSciences",
+    "name": "Descovy",
+    "manufacturer": "Gilead Sciences",
+    "genericName": "Emtricitabine/Tenofov Alafenam",
+    "isOutlier": false,
+    "totalSpending2023": 523097208.52,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 6556647.06,
+        "price": 56.923754966
+      },
+      {
+        "year": 2020,
+        "volume": 7111174.0,
+        "price": 59.81672583
+      },
+      {
+        "year": 2021,
+        "volume": 7643539.0,
+        "price": 62.612399797
+      },
+      {
+        "year": 2022,
+        "volume": 7682393.0,
+        "price": 66.007723331
+      },
+      {
+        "year": 2023,
+        "volume": 7503571.0,
+        "price": 69.713159418
+      }
+    ]
+  },
+  {
+    "id": "Sublocade_IndiviorInc.",
+    "name": "Sublocade",
+    "manufacturer": "Indivior Inc.",
+    "genericName": "Buprenorphine",
+    "isOutlier": false,
+    "totalSpending2023": 502979946.18,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 28482.65,
+        "price": 1918.6656113
+      },
+      {
+        "year": 2020,
+        "volume": 62231.004,
+        "price": 2127.7795416
+      },
+      {
+        "year": 2021,
+        "volume": 118306.042,
+        "price": 2185.7282815
+      },
+      {
+        "year": 2022,
+        "volume": 168401.71,
+        "price": 2254.0473092
+      },
+      {
+        "year": 2023,
+        "volume": 295997.167,
+        "price": 2260.9833459
+      }
+    ]
+  },
+  {
+    "id": "Ingrezza_NeurocrineBios",
+    "name": "Ingrezza",
+    "manufacturer": "Neurocrine Bios",
+    "genericName": "Valbenazine Tosylate",
+    "isOutlier": false,
+    "totalSpending2023": 497737261.51,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 808945.0,
+        "price": 209.48397078
+      },
+      {
+        "year": 2020,
+        "volume": 1119463.0,
+        "price": 214.31435953
+      },
+      {
+        "year": 2021,
+        "volume": 1208353.03,
+        "price": 221.93130416
+      },
+      {
+        "year": 2022,
+        "volume": 1593400.0,
+        "price": 238.42110159
+      },
+      {
+        "year": 2023,
+        "volume": 1972867.0,
+        "price": 252.40828526
+      }
+    ]
+  },
+  {
+    "id": "Genvoya_GileadSciences",
+    "name": "Genvoya",
+    "manufacturer": "Gilead Sciences",
+    "genericName": "Elviteg/Cob/Emtri/Tenof Alafen",
+    "isOutlier": false,
+    "totalSpending2023": 490985159.31,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 8318360.03,
+        "price": 100.94784922
+      },
+      {
+        "year": 2020,
+        "volume": 6855124.0,
+        "price": 104.67490634
+      },
+      {
+        "year": 2021,
+        "volume": 6003176.0,
+        "price": 109.40015399
+      },
+      {
+        "year": 2022,
+        "volume": 4945792.0,
+        "price": 116.13085364
+      },
+      {
+        "year": 2023,
+        "volume": 4017575.0,
+        "price": 122.20933257
+      }
+    ]
+  },
+  {
+    "id": "Epidiolex_JazzPharmaceut",
+    "name": "Epidiolex",
+    "manufacturer": "Jazz Pharmaceut",
+    "genericName": "Cannabidiol (Cbd)",
+    "isOutlier": false,
+    "totalSpending2023": 477553057.75,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 11785486.89,
+        "price": 12.111804744
+      },
+      {
+        "year": 2020,
+        "volume": 20865646.6,
+        "price": 12.793731055
+      },
+      {
+        "year": 2021,
+        "volume": 24751032.55,
+        "price": 13.803553961
+      },
+      {
+        "year": 2022,
+        "volume": 28863472.5,
+        "price": 14.947944837
+      },
+      {
+        "year": 2023,
+        "volume": 31365004.78,
+        "price": 15.225665072
+      }
+    ]
+  },
+  {
+    "id": "Rexulti_OtsukaAmerica",
+    "name": "Rexulti",
+    "manufacturer": "Otsuka America",
+    "genericName": "Brexpiprazole",
+    "isOutlier": false,
+    "totalSpending2023": 471319515.31,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 6512572.0,
+        "price": 37.261107401
+      },
+      {
+        "year": 2020,
+        "volume": 7463563.564,
+        "price": 37.567517171
+      },
+      {
+        "year": 2021,
+        "volume": 8233315.0,
+        "price": 39.894648013
+      },
+      {
+        "year": 2022,
+        "volume": 9343434.31,
+        "price": 42.551927271
+      },
+      {
+        "year": 2023,
+        "volume": 10405527.0,
+        "price": 45.295136224
+      }
+    ]
+  },
+  {
+    "id": "Nurtec ODT_BiohavenPharma",
+    "name": "Nurtec ODT",
+    "manufacturer": "Biohaven Pharma",
+    "genericName": "Rimegepant Sulfate",
+    "isOutlier": false,
+    "totalSpending2023": 444930747.43,
+    "points": [
+      {
+        "year": 2020,
+        "volume": 133608.0,
+        "price": 103.25445437
+      },
+      {
+        "year": 2021,
+        "volume": 931121.008,
+        "price": 107.29961326
+      },
+      {
+        "year": 2022,
+        "volume": 2157410.111,
+        "price": 109.57553331
+      },
+      {
+        "year": 2023,
+        "volume": 3909427.16,
+        "price": 113.80970388
+      }
+    ]
+  },
+  {
+    "id": "Invega Trinza_JanssenPharm.",
+    "name": "Invega Trinza",
+    "manufacturer": "Janssen Pharm.",
+    "genericName": "Paliperidone Palmitate",
+    "isOutlier": false,
+    "totalSpending2023": 434141257.29,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 95839.65,
+        "price": 2935.7441547
+      },
+      {
+        "year": 2020,
+        "volume": 105319.251,
+        "price": 3067.4325371
+      },
+      {
+        "year": 2021,
+        "volume": 108585.227,
+        "price": 3215.5080973
+      },
+      {
+        "year": 2022,
+        "volume": 112425.624,
+        "price": 3400.8962915
+      },
+      {
+        "year": 2023,
+        "volume": 121273.68,
+        "price": 3558.8281395
+      }
+    ]
+  },
+  {
+    "id": "Taltz Autoinjector_EliLilly&Co.",
+    "name": "Taltz Autoinjector",
+    "manufacturer": "Eli Lilly & Co.",
+    "genericName": "Ixekizumab",
+    "isOutlier": false,
+    "totalSpending2023": 427679980.16,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 10829.0,
+        "price": 5322.7173451
+      },
+      {
+        "year": 2020,
+        "volume": 17260.0,
+        "price": 5636.2912729
+      },
+      {
+        "year": 2021,
+        "volume": 33711.0,
+        "price": 5879.5054386
+      },
+      {
+        "year": 2022,
+        "volume": 52577.0,
+        "price": 5801.7827044
+      },
+      {
+        "year": 2023,
+        "volume": 69743.0,
+        "price": 6132.2280395
+      }
+    ]
+  },
+  {
+    "id": "Sofosbuvir-Velpatasvir_AseguaTherapeu",
+    "name": "Sofosbuvir-Velpatasvir",
+    "manufacturer": "Asegua Therapeu",
+    "genericName": "Sofosbuvir/Velpatasvir",
+    "isOutlier": false,
+    "totalSpending2023": 427034352.07,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 697792.0,
+        "price": 277.75202661
+      },
+      {
+        "year": 2020,
+        "volume": 1226653.0,
+        "price": 279.77197154
+      },
+      {
+        "year": 2021,
+        "volume": 1347719.0,
+        "price": 279.61924016
+      },
+      {
+        "year": 2022,
+        "volume": 1410467.0,
+        "price": 278.91103357
+      },
+      {
+        "year": 2023,
+        "volume": 1547677.0,
+        "price": 275.9195569
+      }
+    ]
+  },
+  {
+    "id": "Mounjaro_EliLilly&Co.",
+    "name": "Mounjaro",
+    "manufacturer": "Eli Lilly & Co.",
+    "genericName": "Tirzepatide",
+    "isOutlier": false,
+    "totalSpending2023": 426155516.41,
+    "points": [
+      {
+        "year": 2022,
+        "volume": 71924.5,
+        "price": 471.44889133
+      },
+      {
+        "year": 2023,
+        "volume": 871897.0,
+        "price": 488.86428269
+      }
+    ]
+  },
+  {
+    "id": "Xifaxan_SalixPharmaceu",
+    "name": "Xifaxan",
+    "manufacturer": "Salix Pharmaceu",
+    "genericName": "Rifaximin",
+    "isOutlier": false,
+    "totalSpending2023": 418963969.28,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 6984627.904,
+        "price": 37.585406449
+      },
+      {
+        "year": 2020,
+        "volume": 7316536.46,
+        "price": 40.333986427
+      },
+      {
+        "year": 2021,
+        "volume": 7732023.471,
+        "price": 43.439299957
+      },
+      {
+        "year": 2022,
+        "volume": 8161605.883,
+        "price": 46.912242203
+      },
+      {
+        "year": 2023,
+        "volume": 8363740.386,
+        "price": 50.077081486
+      }
+    ]
+  },
+  {
+    "id": "Advair Diskus_Glaxosmithkline",
+    "name": "Advair Diskus",
+    "manufacturer": "Glaxosmithkline",
+    "genericName": "Fluticasone Propion/Salmeterol",
+    "isOutlier": false,
+    "totalSpending2023": 408331814.08,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 38366018.72,
+        "price": 6.2206664546
+      },
+      {
+        "year": 2020,
+        "volume": 28667946.06,
+        "price": 6.0633339861
+      },
+      {
+        "year": 2021,
+        "volume": 43733165.38,
+        "price": 6.5594042504
+      },
+      {
+        "year": 2022,
+        "volume": 62460806.0,
+        "price": 6.0306314738
+      },
+      {
+        "year": 2023,
+        "volume": 69300440.2,
+        "price": 5.9477657268
+      }
+    ]
+  },
+  {
+    "id": "Adderall XR_TakedaPharmace",
+    "name": "Adderall XR",
+    "manufacturer": "Takeda Pharmace",
+    "genericName": "Dextroamphetamine/Amphetamine",
+    "isOutlier": false,
+    "totalSpending2023": 406085600.22,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 42788217.56,
+        "price": 6.7508439132
+      },
+      {
+        "year": 2020,
+        "volume": 30158565.31,
+        "price": 6.6218971027
+      },
+      {
+        "year": 2021,
+        "volume": 46856660.34,
+        "price": 6.9618006094
+      },
+      {
+        "year": 2022,
+        "volume": 58897130.0,
+        "price": 6.9552130387
+      },
+      {
+        "year": 2023,
+        "volume": 58599390.57,
+        "price": 6.9296352099
+      }
+    ]
+  },
+  {
+    "id": "Creon_AbbvieUSLLC",
+    "name": "Creon",
+    "manufacturer": "Abbvie US LLC",
+    "genericName": "Lipase/Protease/Amylase",
+    "isOutlier": false,
+    "totalSpending2023": 405066436.71,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 51503796.084,
+        "price": 5.6379102514
+      },
+      {
+        "year": 2020,
+        "volume": 53185042.0,
+        "price": 6.1306427289
+      },
+      {
+        "year": 2021,
+        "volume": 54888215.62,
+        "price": 6.6753508857
+      },
+      {
+        "year": 2022,
+        "volume": 55807277.111,
+        "price": 7.2338027788
+      },
+      {
+        "year": 2023,
+        "volume": 54920429.42,
+        "price": 7.7274987596
+      }
+    ]
+  },
+  {
+    "id": "Linzess_AllerganInc.",
+    "name": "Linzess",
+    "manufacturer": "Allergan Inc.",
+    "genericName": "Linaclotide",
+    "isOutlier": false,
+    "totalSpending2023": 403242651.92,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 11659100.6,
+        "price": 13.730789368
+      },
+      {
+        "year": 2020,
+        "volume": 14529216.0,
+        "price": 14.334803525
+      },
+      {
+        "year": 2021,
+        "volume": 16820342.995,
+        "price": 15.008404233
+      },
+      {
+        "year": 2022,
+        "volume": 19483591.0,
+        "price": 15.910273565
+      },
+      {
+        "year": 2023,
+        "volume": 24163600.0,
+        "price": 16.688418684
+      }
+    ]
+  },
+  {
+    "id": "Humira Pen_AbbvieUSLLC",
+    "name": "Humira Pen",
+    "manufacturer": "Abbvie US LLC",
+    "genericName": "Adalimumab",
+    "isOutlier": false,
+    "totalSpending2023": 400153021.52,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 356509.9,
+        "price": 2507.1465802
+      },
+      {
+        "year": 2020,
+        "volume": 201498.15,
+        "price": 2618.9896147
+      },
+      {
+        "year": 2021,
+        "volume": 164283.77,
+        "price": 2760.1337822
+      },
+      {
+        "year": 2022,
+        "volume": 143517.4,
+        "price": 3046.1241778
+      },
+      {
+        "year": 2023,
+        "volume": 122077.2,
+        "price": 3277.8686071
+      }
+    ]
+  },
+  {
+    "id": "Victoza 3-Pak_NovoNordisk",
+    "name": "Victoza 3-Pak",
+    "manufacturer": "Novo Nordisk",
+    "genericName": "Liraglutide",
+    "isOutlier": false,
+    "totalSpending2023": 397695249.4,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 3991217.833,
+        "price": 84.000428698
+      },
+      {
+        "year": 2020,
+        "volume": 3808798.89,
+        "price": 104.53136907
+      },
+      {
+        "year": 2021,
+        "volume": 4279758.732,
+        "price": 109.62524714
+      },
+      {
+        "year": 2022,
+        "volume": 3884985.2,
+        "price": 115.41285162
+      },
+      {
+        "year": 2023,
+        "volume": 3319840.0,
+        "price": 119.7934989
+      }
+    ]
+  },
+  {
+    "id": "Ocrevus_Genentech,Inc.",
+    "name": "Ocrevus",
+    "manufacturer": "Genentech, Inc.",
+    "genericName": "Ocrelizumab",
+    "isOutlier": false,
+    "totalSpending2023": 394067126.72,
+    "points": [
+      {
+        "year": 2019,
+        "volume": 128124.581,
+        "price": 1468.9432811
+      },
+      {
+        "year": 2020,
+        "volume": 158155.261,
+        "price": 1463.2093052
+      },
+      {
+        "year": 2021,
+        "volume": 201589.122,
+        "price": 1461.6702629
+      },
+      {
+        "year": 2022,
+        "volume": 236688.48,
+        "price": 1525.6298589
+      },
+      {
+        "year": 2023,
+        "volume": 247083.637,
+        "price": 1594.8734263
+      }
+    ]
+  }
+]

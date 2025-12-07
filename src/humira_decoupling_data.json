@@ -1,0 +1,62 @@
+[
+    {
+        "Year":2019,
+        "drug":"BIOSIMILAR",
+        "price":null,
+        "volume":null
+    },
+    {
+        "Year":2020,
+        "drug":"BIOSIMILAR",
+        "price":null,
+        "volume":null
+    },
+    {
+        "Year":2021,
+        "drug":"BIOSIMILAR",
+        "price":null,
+        "volume":null
+    },
+    {
+        "Year":2022,
+        "drug":"BIOSIMILAR",
+        "price":null,
+        "volume":null
+    },
+    {
+        "Year":2023,
+        "drug":"BIOSIMILAR",
+        "price":1160.0300487509,
+        "volume":1588.0
+    },
+    {
+        "Year":2019,
+        "drug":"HUMIRA (BRANDED)",
+        "price":2595.9715758371,
+        "volume":755222.0
+    },
+    {
+        "Year":2020,
+        "drug":"HUMIRA (BRANDED)",
+        "price":2772.2033749104,
+        "volume":839856.0
+    },
+    {
+        "Year":2021,
+        "drug":"HUMIRA (BRANDED)",
+        "price":3046.4707146077,
+        "volume":1021796.0
+    },
+    {
+        "Year":2022,
+        "drug":"HUMIRA (BRANDED)",
+        "price":3354.8006729884,
+        "volume":1157714.0
+    },
+    {
+        "Year":2023,
+        "drug":"HUMIRA (BRANDED)",
+        "price":3674.0919754567,
+        "volume":1192368.0
+    }
+]

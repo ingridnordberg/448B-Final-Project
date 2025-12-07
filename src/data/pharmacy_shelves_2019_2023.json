@@ -1,0 +1,5596 @@
+{
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "shelves": {
+    "2019": [
+      {
+        "id": "LATUDA",
+        "brand_name": "Latuda",
+        "generic_name": "Lurasidone HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 1335206054.3,
+        "total_claims": 1063873,
+        "avg_spend_per_claim": 1255.0427112
+      },
+      {
+        "id": "BIKTARVY",
+        "brand_name": "Biktarvy",
+        "generic_name": "Bictegrav/Emtricit/Tenofov Ala",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 1107923624.7,
+        "total_claims": 359610,
+        "avg_spend_per_claim": 3080.9032695
+      },
+      {
+        "id": "INVEGA SUSTENNA",
+        "brand_name": "Invega Sustenna",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 1051947151.6,
+        "total_claims": 500220,
+        "avg_spend_per_claim": 2102.9689969
+      },
+      {
+        "id": "VYVANSE",
+        "brand_name": "Vyvanse",
+        "generic_name": "Lisdexamfetamine Dimesylate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 1033539282.2,
+        "total_claims": 3536959,
+        "avg_spend_per_claim": 292.21127024
+      },
+      {
+        "id": "MAVYRET",
+        "brand_name": "Mavyret",
+        "generic_name": "Glecaprevir/Pibrentasvir",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 1004036195.0,
+        "total_claims": 80940,
+        "avg_spend_per_claim": 12404.697244
+      },
+      {
+        "id": "HUMIRA(CF) PEN",
+        "brand_name": "Humira(Cf) Pen",
+        "generic_name": "Adalimumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 937025477.11,
+        "total_claims": 155557,
+        "avg_spend_per_claim": 6023.6792758
+      },
+      {
+        "id": "HUMIRA PEN",
+        "brand_name": "Humira Pen",
+        "generic_name": "Adalimumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 893822576.58,
+        "total_claims": 152163,
+        "avg_spend_per_claim": 5874.1124753
+      },
+      {
+        "id": "GENVOYA",
+        "brand_name": "Genvoya",
+        "generic_name": "Elviteg/Cob/Emtri/Tenof Alafen",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 839720554.03,
+        "total_claims": 269266,
+        "avg_spend_per_claim": 3118.5539728
+      },
+      {
+        "id": "SUBOXONE",
+        "brand_name": "Suboxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 808022363.0,
+        "total_claims": 3709704,
+        "avg_spend_per_claim": 217.81316326
+      },
+      {
+        "id": "FLOVENT HFA",
+        "brand_name": "Flovent HFA",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 717407102.25,
+        "total_claims": 2996822,
+        "avg_spend_per_claim": 239.38929381
+      },
+      {
+        "id": "BASAGLAR KWIKPEN U-100",
+        "brand_name": "Basaglar Kwikpen U-100",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 691136440.02,
+        "total_claims": 2308384,
+        "avg_spend_per_claim": 299.40271637
+      },
+      {
+        "id": "SYMBICORT",
+        "brand_name": "Symbicort",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 658270145.37,
+        "total_claims": 1921877,
+        "avg_spend_per_claim": 342.51419075
+      },
+      {
+        "id": "JANUVIA",
+        "brand_name": "Januvia",
+        "generic_name": "Sitagliptin Phosphate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 590807772.19,
+        "total_claims": 1232670,
+        "avg_spend_per_claim": 479.2911097
+      },
+      {
+        "id": "LYRICA",
+        "brand_name": "Lyrica",
+        "generic_name": "Pregabalin",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 580035060.82,
+        "total_claims": 1114926,
+        "avg_spend_per_claim": 520.24534437
+      },
+      {
+        "id": "TRIUMEQ",
+        "brand_name": "Triumeq",
+        "generic_name": "Abacavir/Dolutegravir/Lamivudi",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 552999869.57,
+        "total_claims": 191140,
+        "avg_spend_per_claim": 2893.1666295
+      },
+      {
+        "id": "EPCLUSA",
+        "brand_name": "Epclusa",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 534733658.85,
+        "total_claims": 24922,
+        "avg_spend_per_claim": 21456.289979
+      },
+      {
+        "id": "STELARA*",
+        "brand_name": "Stelara*",
+        "generic_name": "Ustekinumab",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 509847750.82,
+        "total_claims": 28977,
+        "avg_spend_per_claim": 17594.91151
+      },
+      {
+        "id": "LANTUS SOLOSTAR",
+        "brand_name": "Lantus Solostar",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 507134200.01,
+        "total_claims": 1251965,
+        "avg_spend_per_claim": 405.07058904
+      },
+      {
+        "id": "ENBREL SURECLICK",
+        "brand_name": "Enbrel Sureclick",
+        "generic_name": "Etanercept",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 483821301.85,
+        "total_claims": 92467,
+        "avg_spend_per_claim": 5232.3672429
+      },
+      {
+        "id": "TRUVADA",
+        "brand_name": "Truvada",
+        "generic_name": "Emtricitabine/Tenofovir (Tdf)",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 470023443.18,
+        "total_claims": 259463,
+        "avg_spend_per_claim": 1811.5239675
+      },
+      {
+        "id": "ABILIFY MAINTENA",
+        "brand_name": "Abilify Maintena",
+        "generic_name": "Aripiprazole",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 460602927.08,
+        "total_claims": 222961,
+        "avg_spend_per_claim": 2065.8452693
+      },
+      {
+        "id": "TIVICAY",
+        "brand_name": "Tivicay",
+        "generic_name": "Dolutegravir Sodium",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 430023429.89,
+        "total_claims": 239274,
+        "avg_spend_per_claim": 1797.2008237
+      },
+      {
+        "id": "VIMPAT*",
+        "brand_name": "Vimpat*",
+        "generic_name": "Lacosamide",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 421090544.15,
+        "total_claims": 477275,
+        "avg_spend_per_claim": 882.28074831
+      },
+      {
+        "id": "METHYLPHENIDATE ER",
+        "brand_name": "Methylphenidate ER",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 417093075.65,
+        "total_claims": 2326481,
+        "avg_spend_per_claim": 179.28067139
+      },
+      {
+        "id": "ELIQUIS",
+        "brand_name": "Eliquis",
+        "generic_name": "Apixaban",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 400798717.41,
+        "total_claims": 934955,
+        "avg_spend_per_claim": 428.68236162
+      },
+      {
+        "id": "NOVOLOG FLEXPEN",
+        "brand_name": "Novolog Flexpen",
+        "generic_name": "Insulin Aspart",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 400076610.29,
+        "total_claims": 680038,
+        "avg_spend_per_claim": 588.31507988
+      },
+      {
+        "id": "KEYTRUDA",
+        "brand_name": "Keytruda",
+        "generic_name": "Pembrolizumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 393979596.47,
+        "total_claims": 49177,
+        "avg_spend_per_claim": 8011.4605704
+      },
+      {
+        "id": "NORDITROPIN FLEXPRO",
+        "brand_name": "Norditropin Flexpro",
+        "generic_name": "Somatropin",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 382409204.47,
+        "total_claims": 89950,
+        "avg_spend_per_claim": 4251.3530236
+      },
+      {
+        "id": "DESCOVY",
+        "brand_name": "Descovy",
+        "generic_name": "Emtricitabine/Tenofov Alafenam",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 373228970.64,
+        "total_claims": 215212,
+        "avg_spend_per_claim": 1734.2386607
+      },
+      {
+        "id": "XARELTO",
+        "brand_name": "Xarelto",
+        "generic_name": "Rivaroxaban",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 370980137.84,
+        "total_claims": 809659,
+        "avg_spend_per_claim": 458.1930638
+      },
+      {
+        "id": "PROAIR HFA",
+        "brand_name": "Proair HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 369648401.45,
+        "total_claims": 4780817,
+        "avg_spend_per_claim": 77.319086142
+      },
+      {
+        "id": "FOCALIN XR",
+        "brand_name": "Focalin XR",
+        "generic_name": "Dexmethylphenidate HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 363090530.52,
+        "total_claims": 929206,
+        "avg_spend_per_claim": 390.75353637
+      },
+      {
+        "id": "ALBUTEROL SULFATE HFA",
+        "brand_name": "Albuterol Sulfate HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 359452767.81,
+        "total_claims": 7838054,
+        "avg_spend_per_claim": 45.859950418
+      },
+      {
+        "id": "TRULICITY",
+        "brand_name": "Trulicity",
+        "generic_name": "Dulaglutide",
+        "year": 2019,
+        "tier": "hero_specialty",
+        "total_spend": 349739189.33,
+        "total_claims": 452749,
+        "avg_spend_per_claim": 772.47920886,
+        "story_blurb": "GLP-1 drug that reshaped diabetes care."
+      },
+      {
+        "id": "REVLIMID",
+        "brand_name": "Revlimid",
+        "generic_name": "Lenalidomide",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 336203787.75,
+        "total_claims": 22531,
+        "avg_spend_per_claim": 14921.831599
+      },
+      {
+        "id": "VICTOZA 3-PAK",
+        "brand_name": "Victoza 3-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 335264009.0,
+        "total_claims": 366694,
+        "avg_spend_per_claim": 914.28823215
+      },
+      {
+        "id": "TECFIDERA",
+        "brand_name": "Tecfidera",
+        "generic_name": "Dimethyl Fumarate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 333520732.74,
+        "total_claims": 42778,
+        "avg_spend_per_claim": 7796.548056
+      },
+      {
+        "id": "IBRANCE",
+        "brand_name": "Ibrance",
+        "generic_name": "Palbociclib",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 318752007.17,
+        "total_claims": 27511,
+        "avg_spend_per_claim": 11586.34754
+      },
+      {
+        "id": "SODIUM CHLORIDE*",
+        "brand_name": "Sodium Chloride*",
+        "generic_name": "0.9 % Sodium Chloride",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 315501869.17,
+        "total_claims": 2181778,
+        "avg_spend_per_claim": 144.60768656
+      },
+      {
+        "id": "BUPRENORPHINE-NALOXONE",
+        "brand_name": "Buprenorphine-Naloxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 308339305.61,
+        "total_claims": 3108041,
+        "avg_spend_per_claim": 99.206962074
+      },
+      {
+        "id": "HUMALOG",
+        "brand_name": "Humalog",
+        "generic_name": "Insulin Lispro",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 300052812.12,
+        "total_claims": 654417,
+        "avg_spend_per_claim": 458.50399993
+      },
+      {
+        "id": "HEMLIBRA",
+        "brand_name": "Hemlibra",
+        "generic_name": "Emicizumab-Kxwh",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 296080606.85,
+        "total_claims": 10694,
+        "avg_spend_per_claim": 27686.609954
+      },
+      {
+        "id": "ODEFSEY",
+        "brand_name": "Odefsey",
+        "generic_name": "Emtricitab/Rilpiviri/Tenof Ala",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 293893976.83,
+        "total_claims": 105115,
+        "avg_spend_per_claim": 2795.9280486
+      },
+      {
+        "id": "VRAYLAR",
+        "brand_name": "Vraylar",
+        "generic_name": "Cariprazine HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 292406782.8,
+        "total_claims": 256913,
+        "avg_spend_per_claim": 1138.1548727
+      },
+      {
+        "id": "PULMOZYME",
+        "brand_name": "Pulmozyme",
+        "generic_name": "Dornase Alfa",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 292398745.96,
+        "total_claims": 70131,
+        "avg_spend_per_claim": 4169.3223533
+      },
+      {
+        "id": "SPIRIVA HANDIHALER",
+        "brand_name": "Spiriva Handihaler",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 292221808.62,
+        "total_claims": 662005,
+        "avg_spend_per_claim": 441.41933765
+      },
+      {
+        "id": "LANTUS",
+        "brand_name": "Lantus",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 291721836.23,
+        "total_claims": 699093,
+        "avg_spend_per_claim": 417.28616397
+      },
+      {
+        "id": "ADDERALL XR",
+        "brand_name": "Adderall XR",
+        "generic_name": "Dextroamphetamine/Amphetamine",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 288917017.8,
+        "total_claims": 1273641,
+        "avg_spend_per_claim": 226.84337093
+      },
+      {
+        "id": "ORKAMBI",
+        "brand_name": "Orkambi",
+        "generic_name": "Lumacaftor/IVacaftor",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 284305682.64,
+        "total_claims": 13992,
+        "avg_spend_per_claim": 20319.159708
+      },
+      {
+        "id": "INVEGA TRINZA",
+        "brand_name": "Invega Trinza",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 281705248.61,
+        "total_claims": 44803,
+        "avg_spend_per_claim": 6287.6425376
+      },
+      {
+        "id": "JARDIANCE",
+        "brand_name": "Jardiance",
+        "generic_name": "Empagliflozin",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 278233246.33,
+        "total_claims": 528437,
+        "avg_spend_per_claim": 526.52112992
+      },
+      {
+        "id": "CREON",
+        "brand_name": "Creon",
+        "generic_name": "Lipase/Protease/Amylase",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 273562672.84,
+        "total_claims": 216223,
+        "avg_spend_per_claim": 1265.1876666
+      },
+      {
+        "id": "CHANTIX",
+        "brand_name": "Chantix",
+        "generic_name": "Varenicline Tartrate",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 270149370.6,
+        "total_claims": 659012,
+        "avg_spend_per_claim": 409.93088229
+      },
+      {
+        "id": "SYMDEKO",
+        "brand_name": "Symdeko",
+        "generic_name": "Tezacaftor/IVacaftor",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 268591578.97,
+        "total_claims": 12327,
+        "avg_spend_per_claim": 21788.884479
+      },
+      {
+        "id": "ADVATE",
+        "brand_name": "Advate",
+        "generic_name": "Antihemophil.FVIII,Full Length",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 264855856.18,
+        "total_claims": 12633,
+        "avg_spend_per_claim": 20965.396674
+      },
+      {
+        "id": "XIFAXAN",
+        "brand_name": "Xifaxan",
+        "generic_name": "Rifaximin",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 262693915.79,
+        "total_claims": 136067,
+        "avg_spend_per_claim": 1930.6217951
+      },
+      {
+        "id": "OPDIVO",
+        "brand_name": "Opdivo",
+        "generic_name": "Nivolumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 261954246.74,
+        "total_claims": 41288,
+        "avg_spend_per_claim": 6344.5612948
+      },
+      {
+        "id": "REMICADE",
+        "brand_name": "Remicade",
+        "generic_name": "Infliximab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 257498647.94,
+        "total_claims": 64021,
+        "avg_spend_per_claim": 4022.0966236
+      },
+      {
+        "id": "VIVITROL",
+        "brand_name": "Vivitrol",
+        "generic_name": "Naltrexone Microspheres",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 243279035.94,
+        "total_claims": 199177,
+        "avg_spend_per_claim": 1221.4213285
+      },
+      {
+        "id": "REXULTI",
+        "brand_name": "Rexulti",
+        "generic_name": "Brexpiprazole",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 242665211.29,
+        "total_claims": 219901,
+        "avg_spend_per_claim": 1103.5202718
+      },
+      {
+        "id": "SYNAGIS",
+        "brand_name": "Synagis",
+        "generic_name": "Palivizumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 240578386.34,
+        "total_claims": 92081,
+        "avg_spend_per_claim": 2612.682164
+      },
+      {
+        "id": "ADVAIR DISKUS",
+        "brand_name": "Advair Diskus",
+        "generic_name": "Fluticasone Propion/Salmeterol",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 239184998.81,
+        "total_claims": 596746,
+        "avg_spend_per_claim": 400.81542031
+      },
+      {
+        "id": "HUMALOG KWIKPEN U-100",
+        "brand_name": "Humalog Kwikpen U-100",
+        "generic_name": "Insulin Lispro",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 239177327.74,
+        "total_claims": 440414,
+        "avg_spend_per_claim": 543.07385265
+      },
+      {
+        "id": "CONCERTA",
+        "brand_name": "Concerta",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 238687728.61,
+        "total_claims": 631753,
+        "avg_spend_per_claim": 377.81811659
+      },
+      {
+        "id": "ADMELOG SOLOSTAR",
+        "brand_name": "Admelog Solostar",
+        "generic_name": "Insulin Lispro",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 237524903.66,
+        "total_claims": 670589,
+        "avg_spend_per_claim": 354.20339979
+      },
+      {
+        "id": "SPINRAZA",
+        "brand_name": "Spinraza",
+        "generic_name": "Nusinersen Sodium/PF",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 236794818.2,
+        "total_claims": 1994,
+        "avg_spend_per_claim": 118753.67011
+      },
+      {
+        "id": "AVASTIN",
+        "brand_name": "Avastin",
+        "generic_name": "Bevacizumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 235619745.08,
+        "total_claims": 305484,
+        "avg_spend_per_claim": 771.2997901
+      },
+      {
+        "id": "OSELTAMIVIR PHOSPHATE",
+        "brand_name": "Oseltamivir Phosphate",
+        "generic_name": "Oseltamivir Phosphate",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 233331146.9,
+        "total_claims": 2405631,
+        "avg_spend_per_claim": 96.993739647
+      },
+      {
+        "id": "COSENTYX SENSOREADY (2 PENS)",
+        "brand_name": "Cosentyx Sensoready (2 Pens)",
+        "generic_name": "Secukinumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 233072752.01,
+        "total_claims": 36780,
+        "avg_spend_per_claim": 6336.9426865
+      },
+      {
+        "id": "XOLAIR",
+        "brand_name": "Xolair",
+        "generic_name": "Omalizumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 231567523.56,
+        "total_claims": 97839,
+        "avg_spend_per_claim": 2366.8222647
+      },
+      {
+        "id": "NOVOSEVEN RT",
+        "brand_name": "Novoseven RT",
+        "generic_name": "Coagulation Factor VIIA,Recomb",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 229312664.26,
+        "total_claims": 2582,
+        "avg_spend_per_claim": 88812.031084
+      },
+      {
+        "id": "HERCEPTIN",
+        "brand_name": "Herceptin",
+        "generic_name": "Trastuzumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 229280393.26,
+        "total_claims": 61541,
+        "avg_spend_per_claim": 3725.6527073
+      },
+      {
+        "id": "ABILIFY*",
+        "brand_name": "Abilify*",
+        "generic_name": "Aripiprazole",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 219720634.07,
+        "total_claims": 232486,
+        "avg_spend_per_claim": 945.09189401
+      },
+      {
+        "id": "EPOGEN",
+        "brand_name": "Epogen",
+        "generic_name": "Epoetin Alfa",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 214206085.13,
+        "total_claims": 1545409,
+        "avg_spend_per_claim": 138.6080223
+      },
+      {
+        "id": "BREO ELLIPTA",
+        "brand_name": "Breo Ellipta",
+        "generic_name": "Fluticasone/Vilanterol",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 213363820.46,
+        "total_claims": 600186,
+        "avg_spend_per_claim": 355.49616362
+      },
+      {
+        "id": "EPINEPHRINE",
+        "brand_name": "Epinephrine",
+        "generic_name": "Epinephrine",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 213101360.31,
+        "total_claims": 744554,
+        "avg_spend_per_claim": 286.21343826
+      },
+      {
+        "id": "EYLEA",
+        "brand_name": "Eylea",
+        "generic_name": "Aflibercept",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 206321540.32,
+        "total_claims": 123119,
+        "avg_spend_per_claim": 1675.7896045
+      },
+      {
+        "id": "BANZEL",
+        "brand_name": "Banzel",
+        "generic_name": "Rufinamide",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 202708778.98,
+        "total_claims": 77938,
+        "avg_spend_per_claim": 2600.8978801
+      },
+      {
+        "id": "RITUXAN",
+        "brand_name": "Rituxan",
+        "generic_name": "Rituximab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 201036494.68,
+        "total_claims": 38020,
+        "avg_spend_per_claim": 5287.6510963
+      },
+      {
+        "id": "NOVOLOG",
+        "brand_name": "Novolog",
+        "generic_name": "Insulin Aspart",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 198198452.77,
+        "total_claims": 334267,
+        "avg_spend_per_claim": 592.93454864
+      },
+      {
+        "id": "ELOCTATE",
+        "brand_name": "Eloctate",
+        "generic_name": "Antihemoph.FVIII Rec,Fc Fusion",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 197439577.16,
+        "total_claims": 6639,
+        "avg_spend_per_claim": 29739.354897
+      },
+      {
+        "id": "HECTOROL",
+        "brand_name": "Hectorol",
+        "generic_name": "Doxercalciferol",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 194116386.59,
+        "total_claims": 1568971,
+        "avg_spend_per_claim": 123.72209976
+      },
+      {
+        "id": "SOFOSBUVIR-VELPATASVIR",
+        "brand_name": "Sofosbuvir-Velpatasvir",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 193813142.15,
+        "total_claims": 26649,
+        "avg_spend_per_claim": 7272.811068
+      },
+      {
+        "id": "LEVEMIR FLEXTOUCH",
+        "brand_name": "Levemir Flextouch",
+        "generic_name": "Insulin Detemir",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 192648949.13,
+        "total_claims": 392089,
+        "avg_spend_per_claim": 491.33984664
+      },
+      {
+        "id": "GABAPENTIN",
+        "brand_name": "Gabapentin",
+        "generic_name": "Gabapentin",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 190356753.36,
+        "total_claims": 13003617,
+        "avg_spend_per_claim": 14.63875423
+      },
+      {
+        "id": "OCREVUS",
+        "brand_name": "Ocrevus",
+        "generic_name": "Ocrelizumab",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 188207742.4,
+        "total_claims": 8023,
+        "avg_spend_per_claim": 23458.524542
+      },
+      {
+        "id": "SABRIL",
+        "brand_name": "Sabril",
+        "generic_name": "Vigabatrin",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 187180656.78,
+        "total_claims": 10423,
+        "avg_spend_per_claim": 17958.424329
+      },
+      {
+        "id": "GENOTROPIN",
+        "brand_name": "Genotropin",
+        "generic_name": "Somatropin",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 184221417.05,
+        "total_claims": 41745,
+        "avg_spend_per_claim": 4413.0175362
+      },
+      {
+        "id": "EXONDYS-51",
+        "brand_name": "Exondys-51",
+        "generic_name": "Eteplirsen",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 181430068.97,
+        "total_claims": 6719,
+        "avg_spend_per_claim": 27002.540403
+      },
+      {
+        "id": "NEULASTA ONPRO",
+        "brand_name": "Neulasta Onpro",
+        "generic_name": "PEGfilgrastim",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 181172962.85,
+        "total_claims": 40075,
+        "avg_spend_per_claim": 4520.8474822
+      },
+      {
+        "id": "DUPIXENT SYRINGE",
+        "brand_name": "Dupixent Syringe",
+        "generic_name": "Dupilumab",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 180206750.69,
+        "total_claims": 60438,
+        "avg_spend_per_claim": 2981.6795839
+      },
+      {
+        "id": "ONDANSETRON HCL",
+        "brand_name": "Ondansetron HCl",
+        "generic_name": "Ondansetron HCl/PF",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 179791037.97,
+        "total_claims": 1492640,
+        "avg_spend_per_claim": 120.45170836
+      },
+      {
+        "id": "BOTOX",
+        "brand_name": "Botox",
+        "generic_name": "Onabotulinumtoxina",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 178888555.04,
+        "total_claims": 190220,
+        "avg_spend_per_claim": 940.42979203
+      },
+      {
+        "id": "DULERA",
+        "brand_name": "Dulera",
+        "generic_name": "Mometasone/Formoterol",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 176974364.29,
+        "total_claims": 557930,
+        "avg_spend_per_claim": 317.19815083
+      },
+      {
+        "id": "SPRYCEL",
+        "brand_name": "Sprycel",
+        "generic_name": "Dasatinib",
+        "year": 2019,
+        "tier": "extreme_specialty",
+        "total_spend": 175569525.46,
+        "total_claims": 15357,
+        "avg_spend_per_claim": 11432.540565
+      },
+      {
+        "id": "SYMTUZA",
+        "brand_name": "Symtuza",
+        "generic_name": "Darunavir/Cob/Emtri/Tenof Alaf",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 174458442.97,
+        "total_claims": 47907,
+        "avg_spend_per_claim": 3641.6065078
+      },
+      {
+        "id": "VENOFER",
+        "brand_name": "Venofer",
+        "generic_name": "Iron Sucrose Complex",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 173939165.87,
+        "total_claims": 1072520,
+        "avg_spend_per_claim": 162.17801614
+      },
+      {
+        "id": "SPIRIVA RESPIMAT",
+        "brand_name": "Spiriva Respimat",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 173390198.62,
+        "total_claims": 407868,
+        "avg_spend_per_claim": 425.11351373
+      },
+      {
+        "id": "MAKENA*",
+        "brand_name": "Makena*",
+        "generic_name": "Hydroxyprogesterone Caproat/PF",
+        "year": 2019,
+        "tier": "specialty",
+        "total_spend": 171965775.42,
+        "total_claims": 70188,
+        "avg_spend_per_claim": 2450.0737365
+      },
+      {
+        "id": "ATORVASTATIN CALCIUM",
+        "brand_name": "Atorvastatin Calcium",
+        "generic_name": "Atorvastatin Calcium",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 133942737.3,
+        "total_claims": 13441571,
+        "avg_spend_per_claim": 9.9648126919
+      },
+      {
+        "id": "LEVOTHYROXINE SODIUM*",
+        "brand_name": "Levothyroxine Sodium*",
+        "generic_name": "Levothyroxine Sodium",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 126069735.52,
+        "total_claims": 9281618,
+        "avg_spend_per_claim": 13.582732614
+      },
+      {
+        "id": "FLUTICASONE PROPIONATE*",
+        "brand_name": "Fluticasone Propionate*",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 114702046.58,
+        "total_claims": 9344571,
+        "avg_spend_per_claim": 12.274725782
+      },
+      {
+        "id": "IBUPROFEN",
+        "brand_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 102710556.53,
+        "total_claims": 13617222,
+        "avg_spend_per_claim": 7.5426953111
+      },
+      {
+        "id": "HYDROCODONE-ACETAMINOPHEN",
+        "brand_name": "Hydrocodone-Acetaminophen",
+        "generic_name": "Hydrocodone/Acetaminophen",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 100995778.22,
+        "total_claims": 7697583,
+        "avg_spend_per_claim": 13.120453293
+      },
+      {
+        "id": "AMOXICILLIN",
+        "brand_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 98075972.17,
+        "total_claims": 13712621,
+        "avg_spend_per_claim": 7.1522411485
+      },
+      {
+        "id": "MONTELUKAST SODIUM",
+        "brand_name": "Montelukast Sodium",
+        "generic_name": "Montelukast Sodium",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 94697886.18,
+        "total_claims": 8865017,
+        "avg_spend_per_claim": 10.682200179
+      },
+      {
+        "id": "SERTRALINE HCL",
+        "brand_name": "Sertraline HCl",
+        "generic_name": "Sertraline HCl",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 72035865.25,
+        "total_claims": 8437783,
+        "avg_spend_per_claim": 8.5372976823
+      },
+      {
+        "id": "OMEPRAZOLE",
+        "brand_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 71263426.02,
+        "total_claims": 10252030,
+        "avg_spend_per_claim": 6.9511527005
+      },
+      {
+        "id": "LISINOPRIL",
+        "brand_name": "Lisinopril",
+        "generic_name": "Lisinopril",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 63161996.0,
+        "total_claims": 11104532,
+        "avg_spend_per_claim": 5.6879475875
+      },
+      {
+        "id": "AMLODIPINE BESYLATE",
+        "brand_name": "Amlodipine Besylate",
+        "generic_name": "Amlodipine Besylate",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 59936631.13,
+        "total_claims": 9540806,
+        "avg_spend_per_claim": 6.2821349821
+      },
+      {
+        "id": "METFORMIN HCL",
+        "brand_name": "Metformin HCl",
+        "generic_name": "Metformin HCl",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 53298583.47,
+        "total_claims": 8783712,
+        "avg_spend_per_claim": 6.0678883222
+      },
+      {
+        "id": "VITAMIN D2",
+        "brand_name": "Vitamin D2",
+        "generic_name": "Ergocalciferol (Vitamin D2)",
+        "year": 2019,
+        "tier": "generic",
+        "total_spend": 35437454.76,
+        "total_claims": 7598342,
+        "avg_spend_per_claim": 4.6638404484
+      }
+    ],
+    "2020": [
+      {
+        "id": "BIKTARVY",
+        "brand_name": "Biktarvy",
+        "generic_name": "Bictegrav/Emtricit/Tenofov Ala",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 1808513280.3,
+        "total_claims": 548967,
+        "avg_spend_per_claim": 3294.3934341
+      },
+      {
+        "id": "HUMIRA(CF) PEN",
+        "brand_name": "Humira(Cf) Pen",
+        "generic_name": "Adalimumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 1752591628.2,
+        "total_claims": 264035,
+        "avg_spend_per_claim": 6637.7246508
+      },
+      {
+        "id": "LATUDA",
+        "brand_name": "Latuda",
+        "generic_name": "Lurasidone HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 1498117922.1,
+        "total_claims": 1126964,
+        "avg_spend_per_claim": 1329.3396436
+      },
+      {
+        "id": "INVEGA SUSTENNA",
+        "brand_name": "Invega Sustenna",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 1164557056.5,
+        "total_claims": 527898,
+        "avg_spend_per_claim": 2206.0266501
+      },
+      {
+        "id": "VYVANSE",
+        "brand_name": "Vyvanse",
+        "generic_name": "Lisdexamfetamine Dimesylate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 1031344624.5,
+        "total_claims": 3326067,
+        "avg_spend_per_claim": 310.07932927
+      },
+      {
+        "id": "SUBOXONE",
+        "brand_name": "Suboxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 857730776.64,
+        "total_claims": 3504806,
+        "avg_spend_per_claim": 244.72988709
+      },
+      {
+        "id": "TRIKAFTA",
+        "brand_name": "Trikafta",
+        "generic_name": "Elexacaftor/Tezacaftor/IVacaft",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 809784059.88,
+        "total_claims": 34635,
+        "avg_spend_per_claim": 23380.512773
+      },
+      {
+        "id": "LANTUS SOLOSTAR",
+        "brand_name": "Lantus Solostar",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 748231981.14,
+        "total_claims": 1716751,
+        "avg_spend_per_claim": 435.84187872
+      },
+      {
+        "id": "STELARA*",
+        "brand_name": "Stelara*",
+        "generic_name": "Ustekinumab",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 724709267.79,
+        "total_claims": 38216,
+        "avg_spend_per_claim": 18963.503972
+      },
+      {
+        "id": "GENVOYA",
+        "brand_name": "Genvoya",
+        "generic_name": "Elviteg/Cob/Emtri/Tenof Alafen",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 717559462.64,
+        "total_claims": 216693,
+        "avg_spend_per_claim": 3311.4104408
+      },
+      {
+        "id": "FLOVENT HFA",
+        "brand_name": "Flovent HFA",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 713304510.26,
+        "total_claims": 2844481,
+        "avg_spend_per_claim": 250.76789413
+      },
+      {
+        "id": "MAVYRET",
+        "brand_name": "Mavyret",
+        "generic_name": "Glecaprevir/Pibrentasvir",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 642505258.43,
+        "total_claims": 50880,
+        "avg_spend_per_claim": 12627.854922
+      },
+      {
+        "id": "BASAGLAR KWIKPEN U-100",
+        "brand_name": "Basaglar Kwikpen U-100",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 632967929.35,
+        "total_claims": 2007583,
+        "avg_spend_per_claim": 315.28854814
+      },
+      {
+        "id": "TRULICITY",
+        "brand_name": "Trulicity",
+        "generic_name": "Dulaglutide",
+        "year": 2020,
+        "tier": "hero_specialty",
+        "total_spend": 594257024.34,
+        "total_claims": 706785,
+        "avg_spend_per_claim": 840.78895893,
+        "story_blurb": "GLP-1 drug that reshaped diabetes care."
+      },
+      {
+        "id": "ELIQUIS",
+        "brand_name": "Eliquis",
+        "generic_name": "Apixaban",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 589619080.2,
+        "total_claims": 1246090,
+        "avg_spend_per_claim": 473.17535668
+      },
+      {
+        "id": "JANUVIA",
+        "brand_name": "Januvia",
+        "generic_name": "Sitagliptin Phosphate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 574114885.28,
+        "total_claims": 1049927,
+        "avg_spend_per_claim": 546.81409782
+      },
+      {
+        "id": "HUMIRA PEN",
+        "brand_name": "Humira Pen",
+        "generic_name": "Adalimumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 527721562.24,
+        "total_claims": 84826,
+        "avg_spend_per_claim": 6221.2241794
+      },
+      {
+        "id": "KEYTRUDA",
+        "brand_name": "Keytruda",
+        "generic_name": "Pembrolizumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 522894859.93,
+        "total_claims": 62347,
+        "avg_spend_per_claim": 8386.8487647
+      },
+      {
+        "id": "ABILIFY MAINTENA",
+        "brand_name": "Abilify Maintena",
+        "generic_name": "Aripiprazole",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 522294469.69,
+        "total_claims": 250884,
+        "avg_spend_per_claim": 2081.8165753
+      },
+      {
+        "id": "VRAYLAR",
+        "brand_name": "Vraylar",
+        "generic_name": "Cariprazine HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 511437243.91,
+        "total_claims": 433312,
+        "avg_spend_per_claim": 1180.2979006
+      },
+      {
+        "id": "ENBREL SURECLICK",
+        "brand_name": "Enbrel Sureclick",
+        "generic_name": "Etanercept",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 511380071.27,
+        "total_claims": 91874,
+        "avg_spend_per_claim": 5566.1021755
+      },
+      {
+        "id": "SYMBICORT",
+        "brand_name": "Symbicort",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 508815609.05,
+        "total_claims": 1406581,
+        "avg_spend_per_claim": 361.73928771
+      },
+      {
+        "id": "TRIUMEQ",
+        "brand_name": "Triumeq",
+        "generic_name": "Abacavir/Dolutegravir/Lamivudi",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 501134273.63,
+        "total_claims": 162158,
+        "avg_spend_per_claim": 3090.4073412
+      },
+      {
+        "id": "ALBUTEROL SULFATE HFA",
+        "brand_name": "Albuterol Sulfate HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 495051360.15,
+        "total_claims": 11592890,
+        "avg_spend_per_claim": 42.703015396
+      },
+      {
+        "id": "HEMLIBRA",
+        "brand_name": "Hemlibra",
+        "generic_name": "Emicizumab-Kxwh",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 475222755.95,
+        "total_claims": 17414,
+        "avg_spend_per_claim": 27289.695415
+      },
+      {
+        "id": "VIMPAT*",
+        "brand_name": "Vimpat*",
+        "generic_name": "Lacosamide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 470668521.37,
+        "total_claims": 511051,
+        "avg_spend_per_claim": 920.98150942
+      },
+      {
+        "id": "JARDIANCE",
+        "brand_name": "Jardiance",
+        "generic_name": "Empagliflozin",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 461303240.91,
+        "total_claims": 762034,
+        "avg_spend_per_claim": 605.35781987
+      },
+      {
+        "id": "NORDITROPIN FLEXPRO",
+        "brand_name": "Norditropin Flexpro",
+        "generic_name": "Somatropin",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 456175990.71,
+        "total_claims": 101428,
+        "avg_spend_per_claim": 4497.5351058
+      },
+      {
+        "id": "BUPRENORPHINE-NALOXONE",
+        "brand_name": "Buprenorphine-Naloxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 434196589.92,
+        "total_claims": 4436809,
+        "avg_spend_per_claim": 97.862357816
+      },
+      {
+        "id": "XARELTO",
+        "brand_name": "Xarelto",
+        "generic_name": "Rivaroxaban",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 430827876.95,
+        "total_claims": 851034,
+        "avg_spend_per_claim": 506.24049915
+      },
+      {
+        "id": "DESCOVY",
+        "brand_name": "Descovy",
+        "generic_name": "Emtricitabine/Tenofov Alafenam",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 425367145.49,
+        "total_claims": 227007,
+        "avg_spend_per_claim": 1873.8062945
+      },
+      {
+        "id": "NOVOLOG FLEXPEN",
+        "brand_name": "Novolog Flexpen",
+        "generic_name": "Insulin Aspart",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 413670820.59,
+        "total_claims": 644551,
+        "avg_spend_per_claim": 641.79687967
+      },
+      {
+        "id": "VICTOZA 3-PAK",
+        "brand_name": "Victoza 3-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 398138962.48,
+        "total_claims": 401775,
+        "avg_spend_per_claim": 990.95006529
+      },
+      {
+        "id": "TIVICAY",
+        "brand_name": "Tivicay",
+        "generic_name": "Dolutegravir Sodium",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 391333536.16,
+        "total_claims": 204758,
+        "avg_spend_per_claim": 1911.2002274
+      },
+      {
+        "id": "EPCLUSA",
+        "brand_name": "Epclusa",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 388916402.25,
+        "total_claims": 17104,
+        "avg_spend_per_claim": 22738.330347
+      },
+      {
+        "id": "DUPIXENT SYRINGE",
+        "brand_name": "Dupixent Syringe",
+        "generic_name": "Dupilumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 379760376.33,
+        "total_claims": 125034,
+        "avg_spend_per_claim": 3037.2568768
+      },
+      {
+        "id": "REVLIMID",
+        "brand_name": "Revlimid",
+        "generic_name": "Lenalidomide",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 379379276.37,
+        "total_claims": 24064,
+        "avg_spend_per_claim": 15765.428706
+      },
+      {
+        "id": "IBRANCE",
+        "brand_name": "Ibrance",
+        "generic_name": "Palbociclib",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 344747056.11,
+        "total_claims": 28414,
+        "avg_spend_per_claim": 12132.999793
+      },
+      {
+        "id": "COSENTYX SENSOREADY (2 PENS)",
+        "brand_name": "Cosentyx Sensoready (2 Pens)",
+        "generic_name": "Secukinumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 343423774.49,
+        "total_claims": 53895,
+        "avg_spend_per_claim": 6372.089702
+      },
+      {
+        "id": "SOFOSBUVIR-VELPATASVIR",
+        "brand_name": "Sofosbuvir-Velpatasvir",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 343183128.2,
+        "total_claims": 44759,
+        "avg_spend_per_claim": 7667.3546817
+      },
+      {
+        "id": "SODIUM CHLORIDE*",
+        "brand_name": "Sodium Chloride*",
+        "generic_name": "0.9 % Sodium Chloride",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 341511551.25,
+        "total_claims": 2085747,
+        "avg_spend_per_claim": 163.7358468
+      },
+      {
+        "id": "TRUVADA",
+        "brand_name": "Truvada",
+        "generic_name": "Emtricitabine/Tenofovir (Tdf)",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 333413006.43,
+        "total_claims": 170218,
+        "avg_spend_per_claim": 1958.7411815
+      },
+      {
+        "id": "INVEGA TRINZA",
+        "brand_name": "Invega Trinza",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 323086742.68,
+        "total_claims": 49250,
+        "avg_spend_per_claim": 6560.1369072
+      },
+      {
+        "id": "SPIRIVA HANDIHALER",
+        "brand_name": "Spiriva Handihaler",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 320064257.42,
+        "total_claims": 657121,
+        "avg_spend_per_claim": 487.07050516
+      },
+      {
+        "id": "CREON",
+        "brand_name": "Creon",
+        "generic_name": "Lipase/Protease/Amylase",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 307344389.87,
+        "total_claims": 217887,
+        "avg_spend_per_claim": 1410.5678167
+      },
+      {
+        "id": "FOCALIN XR",
+        "brand_name": "Focalin XR",
+        "generic_name": "Dexmethylphenidate HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 300808255.73,
+        "total_claims": 759847,
+        "avg_spend_per_claim": 395.88003339
+      },
+      {
+        "id": "PROAIR HFA",
+        "brand_name": "Proair HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 297605582.45,
+        "total_claims": 3869176,
+        "avg_spend_per_claim": 76.917044469
+      },
+      {
+        "id": "XIFAXAN",
+        "brand_name": "Xifaxan",
+        "generic_name": "Rifaximin",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 295225548.23,
+        "total_claims": 140455,
+        "avg_spend_per_claim": 2101.9226673
+      },
+      {
+        "id": "ODEFSEY",
+        "brand_name": "Odefsey",
+        "generic_name": "Emtricitab/Rilpiviri/Tenof Ala",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 290614621.33,
+        "total_claims": 96940,
+        "avg_spend_per_claim": 2997.8813836
+      },
+      {
+        "id": "TECFIDERA",
+        "brand_name": "Tecfidera",
+        "generic_name": "Dimethyl Fumarate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 284200926.81,
+        "total_claims": 34246,
+        "avg_spend_per_claim": 8298.8064828
+      },
+      {
+        "id": "PULMOZYME",
+        "brand_name": "Pulmozyme",
+        "generic_name": "Dornase Alfa",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 283649623.39,
+        "total_claims": 68346,
+        "avg_spend_per_claim": 4150.2007929
+      },
+      {
+        "id": "REXULTI",
+        "brand_name": "Rexulti",
+        "generic_name": "Brexpiprazole",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 280387183.55,
+        "total_claims": 246877,
+        "avg_spend_per_claim": 1135.7363527
+      },
+      {
+        "id": "OZEMPIC",
+        "brand_name": "Ozempic",
+        "generic_name": "Semaglutide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 274477676.16,
+        "total_claims": 321941,
+        "avg_spend_per_claim": 852.57135985
+      },
+      {
+        "id": "SYMTUZA",
+        "brand_name": "Symtuza",
+        "generic_name": "Darunavir/Cob/Emtri/Tenof Alaf",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 268543741.68,
+        "total_claims": 69968,
+        "avg_spend_per_claim": 3838.093724
+      },
+      {
+        "id": "EPIDIOLEX",
+        "brand_name": "Epidiolex",
+        "generic_name": "Cannabidiol (Cbd)",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 266949470.88,
+        "total_claims": 112305,
+        "avg_spend_per_claim": 2377.0043264
+      },
+      {
+        "id": "VIVITROL",
+        "brand_name": "Vivitrol",
+        "generic_name": "Naltrexone Microspheres",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 262862723.19,
+        "total_claims": 210486,
+        "avg_spend_per_claim": 1248.8370875
+      },
+      {
+        "id": "CONCERTA",
+        "brand_name": "Concerta",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 262570221.79,
+        "total_claims": 664297,
+        "avg_spend_per_claim": 395.26028537
+      },
+      {
+        "id": "CHANTIX",
+        "brand_name": "Chantix",
+        "generic_name": "Varenicline Tartrate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 261744929.56,
+        "total_claims": 604320,
+        "avg_spend_per_claim": 433.12306321
+      },
+      {
+        "id": "HUMALOG",
+        "brand_name": "Humalog",
+        "generic_name": "Insulin Lispro",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 254498326.29,
+        "total_claims": 505877,
+        "avg_spend_per_claim": 503.08341018
+      },
+      {
+        "id": "LANTUS",
+        "brand_name": "Lantus",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 251442569.94,
+        "total_claims": 590222,
+        "avg_spend_per_claim": 426.01355073
+      },
+      {
+        "id": "HUMIRA(CF)",
+        "brand_name": "Humira(Cf)",
+        "generic_name": "Adalimumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 248458123.41,
+        "total_claims": 38387,
+        "avg_spend_per_claim": 6472.4548261
+      },
+      {
+        "id": "INGREZZA",
+        "brand_name": "Ingrezza",
+        "generic_name": "Valbenazine Tosylate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 239732265.78,
+        "total_claims": 37985,
+        "avg_spend_per_claim": 6311.2351133
+      },
+      {
+        "id": "EPOGEN",
+        "brand_name": "Epogen",
+        "generic_name": "Epoetin Alfa",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 238659783.85,
+        "total_claims": 1636758,
+        "avg_spend_per_claim": 145.81250487
+      },
+      {
+        "id": "XOLAIR",
+        "brand_name": "Xolair",
+        "generic_name": "Omalizumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 235390092.73,
+        "total_claims": 108045,
+        "avg_spend_per_claim": 2178.6301331
+      },
+      {
+        "id": "OPDIVO",
+        "brand_name": "Opdivo",
+        "generic_name": "Nivolumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 235355433.54,
+        "total_claims": 34129,
+        "avg_spend_per_claim": 6896.0541926
+      },
+      {
+        "id": "EYLEA",
+        "brand_name": "Eylea",
+        "generic_name": "Aflibercept",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 232184660.68,
+        "total_claims": 136908,
+        "avg_spend_per_claim": 1695.9174094
+      },
+      {
+        "id": "METHYLPHENIDATE ER",
+        "brand_name": "Methylphenidate ER",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 231716343.82,
+        "total_claims": 1865498,
+        "avg_spend_per_claim": 124.2115209
+      },
+      {
+        "id": "OCREVUS",
+        "brand_name": "Ocrevus",
+        "generic_name": "Ocrelizumab",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 231414249.56,
+        "total_claims": 9553,
+        "avg_spend_per_claim": 24224.248881
+      },
+      {
+        "id": "SYNAGIS",
+        "brand_name": "Synagis",
+        "generic_name": "Palivizumab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 230280439.3,
+        "total_claims": 85793,
+        "avg_spend_per_claim": 2684.1401898
+      },
+      {
+        "id": "REMICADE",
+        "brand_name": "Remicade",
+        "generic_name": "Infliximab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 225441351.61,
+        "total_claims": 61534,
+        "avg_spend_per_claim": 3663.687581
+      },
+      {
+        "id": "HUMALOG KWIKPEN U-100",
+        "brand_name": "Humalog Kwikpen U-100",
+        "generic_name": "Insulin Lispro",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 220925116.87,
+        "total_claims": 379763,
+        "avg_spend_per_claim": 581.74471149
+      },
+      {
+        "id": "HEPARIN SODIUM",
+        "brand_name": "Heparin Sodium",
+        "generic_name": "Heparin Sodium,Porcine",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 219026871.71,
+        "total_claims": 1283278,
+        "avg_spend_per_claim": 170.67764873
+      },
+      {
+        "id": "BUDESONIDE-FORMOTEROL FUMARATE",
+        "brand_name": "Budesonide-Formoterol Fumarate",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 217953603.48,
+        "total_claims": 795988,
+        "avg_spend_per_claim": 273.81518752
+      },
+      {
+        "id": "LEVEMIR FLEXTOUCH",
+        "brand_name": "Levemir Flextouch",
+        "generic_name": "Insulin Detemir",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 217772046.26,
+        "total_claims": 416090,
+        "avg_spend_per_claim": 523.37726516
+      },
+      {
+        "id": "BANZEL",
+        "brand_name": "Banzel",
+        "generic_name": "Rufinamide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 216217935.42,
+        "total_claims": 75777,
+        "avg_spend_per_claim": 2853.3451498
+      },
+      {
+        "id": "ADVATE",
+        "brand_name": "Advate",
+        "generic_name": "Antihemophil.FVIII,Full Length",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 215356129.65,
+        "total_claims": 10569,
+        "avg_spend_per_claim": 20376.206798
+      },
+      {
+        "id": "ARISTADA",
+        "brand_name": "Aristada",
+        "generic_name": "Aripiprazole Lauroxil",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 214172729.71,
+        "total_claims": 87835,
+        "avg_spend_per_claim": 2438.3529312
+      },
+      {
+        "id": "LINZESS",
+        "brand_name": "Linzess",
+        "generic_name": "Linaclotide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 208273470.85,
+        "total_claims": 431707,
+        "avg_spend_per_claim": 482.44172749
+      },
+      {
+        "id": "EXONDYS-51",
+        "brand_name": "Exondys-51",
+        "generic_name": "Eteplirsen",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 206480551.92,
+        "total_claims": 7648,
+        "avg_spend_per_claim": 26997.980115
+      },
+      {
+        "id": "SPINRAZA",
+        "brand_name": "Spinraza",
+        "generic_name": "Nusinersen Sodium/PF",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 204956097.37,
+        "total_claims": 1723,
+        "avg_spend_per_claim": 118953.04548
+      },
+      {
+        "id": "SPIRIVA RESPIMAT",
+        "brand_name": "Spiriva Respimat",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 203929346.95,
+        "total_claims": 450239,
+        "avg_spend_per_claim": 452.93576734
+      },
+      {
+        "id": "GABAPENTIN",
+        "brand_name": "Gabapentin",
+        "generic_name": "Gabapentin",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 201258088.31,
+        "total_claims": 13088361,
+        "avg_spend_per_claim": 15.376874791
+      },
+      {
+        "id": "ADDERALL XR",
+        "brand_name": "Adderall XR",
+        "generic_name": "Dextroamphetamine/Amphetamine",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 199771043.43,
+        "total_claims": 880040,
+        "avg_spend_per_claim": 227.00223107
+      },
+      {
+        "id": "HECTOROL",
+        "brand_name": "Hectorol",
+        "generic_name": "Doxercalciferol",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 198047259.24,
+        "total_claims": 1631784,
+        "avg_spend_per_claim": 121.36855076
+      },
+      {
+        "id": "ONDANSETRON HCL",
+        "brand_name": "Ondansetron HCl",
+        "generic_name": "Ondansetron HCl/PF",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 197524837.9,
+        "total_claims": 1332654,
+        "avg_spend_per_claim": 148.21914608
+      },
+      {
+        "id": "SPRYCEL",
+        "brand_name": "Sprycel",
+        "generic_name": "Dasatinib",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 196774535.37,
+        "total_claims": 16168,
+        "avg_spend_per_claim": 12170.616982
+      },
+      {
+        "id": "EPINEPHRINE",
+        "brand_name": "Epinephrine",
+        "generic_name": "Epinephrine",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 194454410.81,
+        "total_claims": 688254,
+        "avg_spend_per_claim": 282.5329178
+      },
+      {
+        "id": "NOVOLOG",
+        "brand_name": "Novolog",
+        "generic_name": "Insulin Aspart",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 190899790.78,
+        "total_claims": 294243,
+        "avg_spend_per_claim": 648.78277743
+      },
+      {
+        "id": "SABRIL",
+        "brand_name": "Sabril",
+        "generic_name": "Vigabatrin",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 187736199.98,
+        "total_claims": 9238,
+        "avg_spend_per_claim": 20322.169299
+      },
+      {
+        "id": "NOVOSEVEN RT",
+        "brand_name": "Novoseven RT",
+        "generic_name": "Coagulation Factor VIIA,Recomb",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 186284686.28,
+        "total_claims": 2608,
+        "avg_spend_per_claim": 71428.177255
+      },
+      {
+        "id": "ELOCTATE",
+        "brand_name": "Eloctate",
+        "generic_name": "Antihemoph.FVIII Rec,Fc Fusion",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 181150600.08,
+        "total_claims": 6201,
+        "avg_spend_per_claim": 29213.126928
+      },
+      {
+        "id": "ORKAMBI",
+        "brand_name": "Orkambi",
+        "generic_name": "Lumacaftor/IVacaftor",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 180868870.19,
+        "total_claims": 8797,
+        "avg_spend_per_claim": 20560.289893
+      },
+      {
+        "id": "VENOFER",
+        "brand_name": "Venofer",
+        "generic_name": "Iron Sucrose Complex",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 180487309.37,
+        "total_claims": 1143065,
+        "avg_spend_per_claim": 157.89767806
+      },
+      {
+        "id": "ENTRESTO",
+        "brand_name": "Entresto",
+        "generic_name": "Sacubitril/Valsartan",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 180274536.53,
+        "total_claims": 308426,
+        "avg_spend_per_claim": 584.49850703
+      },
+      {
+        "id": "DULERA",
+        "brand_name": "Dulera",
+        "generic_name": "Mometasone/Formoterol",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 178208454.41,
+        "total_claims": 557290,
+        "avg_spend_per_claim": 319.77687454
+      },
+      {
+        "id": "RITUXAN",
+        "brand_name": "Rituxan",
+        "generic_name": "Rituximab",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 178093821.24,
+        "total_claims": 33186,
+        "avg_spend_per_claim": 5366.5347207
+      },
+      {
+        "id": "RAVICTI",
+        "brand_name": "Ravicti",
+        "generic_name": "Glycerol Phenylbutyrate",
+        "year": 2020,
+        "tier": "extreme_specialty",
+        "total_spend": 176490511.76,
+        "total_claims": 3371,
+        "avg_spend_per_claim": 52355.535972
+      },
+      {
+        "id": "GENOTROPIN",
+        "brand_name": "Genotropin",
+        "generic_name": "Somatropin",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 175568160.59,
+        "total_claims": 37319,
+        "avg_spend_per_claim": 4704.5247887
+      },
+      {
+        "id": "BOTOX",
+        "brand_name": "Botox",
+        "generic_name": "Onabotulinumtoxina",
+        "year": 2020,
+        "tier": "specialty",
+        "total_spend": 174800209.28,
+        "total_claims": 193705,
+        "avg_spend_per_claim": 902.4042192
+      },
+      {
+        "id": "ATORVASTATIN CALCIUM",
+        "brand_name": "Atorvastatin Calcium",
+        "generic_name": "Atorvastatin Calcium",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 134702157.11,
+        "total_claims": 13856439,
+        "avg_spend_per_claim": 9.7212680047
+      },
+      {
+        "id": "LEVOTHYROXINE SODIUM*",
+        "brand_name": "Levothyroxine Sodium*",
+        "generic_name": "Levothyroxine Sodium",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 125236900.97,
+        "total_claims": 8626855,
+        "avg_spend_per_claim": 14.517098174
+      },
+      {
+        "id": "FLUTICASONE PROPIONATE*",
+        "brand_name": "Fluticasone Propionate*",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 107879185.77,
+        "total_claims": 8742110,
+        "avg_spend_per_claim": 12.340177116
+      },
+      {
+        "id": "IBUPROFEN",
+        "brand_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 94353371.65,
+        "total_claims": 12116493,
+        "avg_spend_per_claim": 7.7871849264
+      },
+      {
+        "id": "MONTELUKAST SODIUM",
+        "brand_name": "Montelukast Sodium",
+        "generic_name": "Montelukast Sodium",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 82997861.1,
+        "total_claims": 8363199,
+        "avg_spend_per_claim": 9.9241762751
+      },
+      {
+        "id": "OMEPRAZOLE",
+        "brand_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 79681084.36,
+        "total_claims": 10782397,
+        "avg_spend_per_claim": 7.3899230718
+      },
+      {
+        "id": "SERTRALINE HCL",
+        "brand_name": "Sertraline HCl",
+        "generic_name": "Sertraline HCl",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 78608323.62,
+        "total_claims": 8852775,
+        "avg_spend_per_claim": 8.8795122004
+      },
+      {
+        "id": "TRAZODONE HCL",
+        "brand_name": "Trazodone HCl",
+        "generic_name": "Trazodone HCl",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 71995920.26,
+        "total_claims": 7702828,
+        "avg_spend_per_claim": 9.3466867312
+      },
+      {
+        "id": "LISINOPRIL",
+        "brand_name": "Lisinopril",
+        "generic_name": "Lisinopril",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 68213006.66,
+        "total_claims": 10603258,
+        "avg_spend_per_claim": 6.4332120052
+      },
+      {
+        "id": "AMOXICILLIN",
+        "brand_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 61035819.57,
+        "total_claims": 8926751,
+        "avg_spend_per_claim": 6.8374058568
+      },
+      {
+        "id": "AMLODIPINE BESYLATE",
+        "brand_name": "Amlodipine Besylate",
+        "generic_name": "Amlodipine Besylate",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 60484593.36,
+        "total_claims": 9463181,
+        "avg_spend_per_claim": 6.3915710119
+      },
+      {
+        "id": "METFORMIN HCL",
+        "brand_name": "Metformin HCl",
+        "generic_name": "Metformin HCl",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 53353407.21,
+        "total_claims": 8852936,
+        "avg_spend_per_claim": 6.0266342386
+      },
+      {
+        "id": "VITAMIN D2",
+        "brand_name": "Vitamin D2",
+        "generic_name": "Ergocalciferol (Vitamin D2)",
+        "year": 2020,
+        "tier": "generic",
+        "total_spend": 34850092.14,
+        "total_claims": 7383040,
+        "avg_spend_per_claim": 4.7202903059
+      }
+    ],
+    "2021": [
+      {
+        "id": "HUMIRA(CF) PEN",
+        "brand_name": "Humira(Cf) Pen",
+        "generic_name": "Adalimumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 2683946998.3,
+        "total_claims": 363646,
+        "avg_spend_per_claim": 7380.658658
+      },
+      {
+        "id": "BIKTARVY",
+        "brand_name": "Biktarvy",
+        "generic_name": "Bictegrav/Emtricit/Tenofov Ala",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 2327391396.0,
+        "total_claims": 663939,
+        "avg_spend_per_claim": 3505.429559
+      },
+      {
+        "id": "LATUDA",
+        "brand_name": "Latuda",
+        "generic_name": "Lurasidone HCl",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 1634657856.0,
+        "total_claims": 1173019,
+        "avg_spend_per_claim": 1393.5476373
+      },
+      {
+        "id": "INVEGA SUSTENNA",
+        "brand_name": "Invega Sustenna",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 1290547401.5,
+        "total_claims": 559080,
+        "avg_spend_per_claim": 2308.3412061
+      },
+      {
+        "id": "TRULICITY",
+        "brand_name": "Trulicity",
+        "generic_name": "Dulaglutide",
+        "year": 2021,
+        "tier": "hero_specialty",
+        "total_spend": 1157346000.5,
+        "total_claims": 1265574,
+        "avg_spend_per_claim": 914.48307286,
+        "story_blurb": "GLP-1 drug that reshaped diabetes care."
+      },
+      {
+        "id": "VYVANSE",
+        "brand_name": "Vyvanse",
+        "generic_name": "Lisdexamfetamine Dimesylate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 1151046591.8,
+        "total_claims": 3560915,
+        "avg_spend_per_claim": 323.24461319
+      },
+      {
+        "id": "TRIKAFTA",
+        "brand_name": "Trikafta",
+        "generic_name": "Elexacaftor/Tezacaftor/IVacaft",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 1091260410.3,
+        "total_claims": 46566,
+        "avg_spend_per_claim": 23434.703652
+      },
+      {
+        "id": "STELARA*",
+        "brand_name": "Stelara*",
+        "generic_name": "Ustekinumab",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 1061798531.8,
+        "total_claims": 51753,
+        "avg_spend_per_claim": 20516.656653
+      },
+      {
+        "id": "SUBOXONE",
+        "brand_name": "Suboxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 963774694.96,
+        "total_claims": 3539639,
+        "avg_spend_per_claim": 272.28050515
+      },
+      {
+        "id": "LANTUS SOLOSTAR",
+        "brand_name": "Lantus Solostar",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 942979442.49,
+        "total_claims": 1995812,
+        "avg_spend_per_claim": 472.47909246
+      },
+      {
+        "id": "ELIQUIS",
+        "brand_name": "Eliquis",
+        "generic_name": "Apixaban",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 826848692.66,
+        "total_claims": 1603591,
+        "avg_spend_per_claim": 515.62318114
+      },
+      {
+        "id": "JARDIANCE",
+        "brand_name": "Jardiance",
+        "generic_name": "Empagliflozin",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 775265772.02,
+        "total_claims": 1142748,
+        "avg_spend_per_claim": 678.42233985
+      },
+      {
+        "id": "FLOVENT HFA",
+        "brand_name": "Flovent HFA",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 710407447.9,
+        "total_claims": 2722901,
+        "avg_spend_per_claim": 260.90094642
+      },
+      {
+        "id": "VRAYLAR",
+        "brand_name": "Vraylar",
+        "generic_name": "Cariprazine HCl",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 670506544.15,
+        "total_claims": 546456,
+        "avg_spend_per_claim": 1227.0092087
+      },
+      {
+        "id": "GENVOYA",
+        "brand_name": "Genvoya",
+        "generic_name": "Elviteg/Cob/Emtri/Tenof Alafen",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 656748378.85,
+        "total_claims": 185680,
+        "avg_spend_per_claim": 3536.9904074
+      },
+      {
+        "id": "MAVYRET",
+        "brand_name": "Mavyret",
+        "generic_name": "Glecaprevir/Pibrentasvir",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 646807348.5,
+        "total_claims": 50606,
+        "avg_spend_per_claim": 12781.238361
+      },
+      {
+        "id": "HEMLIBRA",
+        "brand_name": "Hemlibra",
+        "generic_name": "Emicizumab-Kxwh",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 642351438.04,
+        "total_claims": 22953,
+        "avg_spend_per_claim": 27985.511177
+      },
+      {
+        "id": "SYMBICORT",
+        "brand_name": "Symbicort",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 631653091.05,
+        "total_claims": 1657901,
+        "avg_spend_per_claim": 380.99566322
+      },
+      {
+        "id": "ENBREL SURECLICK",
+        "brand_name": "Enbrel Sureclick",
+        "generic_name": "Etanercept",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 625910445.76,
+        "total_claims": 104010,
+        "avg_spend_per_claim": 6017.791037
+      },
+      {
+        "id": "JANUVIA",
+        "brand_name": "Januvia",
+        "generic_name": "Sitagliptin Phosphate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 614191995.8,
+        "total_claims": 1008216,
+        "avg_spend_per_claim": 609.1869161
+      },
+      {
+        "id": "KEYTRUDA",
+        "brand_name": "Keytruda",
+        "generic_name": "Pembrolizumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 601121230.3,
+        "total_claims": 66809,
+        "avg_spend_per_claim": 8997.6085602
+      },
+      {
+        "id": "ABILIFY MAINTENA",
+        "brand_name": "Abilify Maintena",
+        "generic_name": "Aripiprazole",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 588910720.05,
+        "total_claims": 271706,
+        "avg_spend_per_claim": 2167.455706
+      },
+      {
+        "id": "VIMPAT*",
+        "brand_name": "Vimpat*",
+        "generic_name": "Lacosamide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 543675514.18,
+        "total_claims": 556366,
+        "avg_spend_per_claim": 977.19040017
+      },
+      {
+        "id": "NORDITROPIN FLEXPRO",
+        "brand_name": "Norditropin Flexpro",
+        "generic_name": "Somatropin",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 530768654.46,
+        "total_claims": 112978,
+        "avg_spend_per_claim": 4697.98239
+      },
+      {
+        "id": "DUPIXENT SYRINGE",
+        "brand_name": "Dupixent Syringe",
+        "generic_name": "Dupilumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 511987948.07,
+        "total_claims": 164171,
+        "avg_spend_per_claim": 3118.6259941
+      },
+      {
+        "id": "OZEMPIC",
+        "brand_name": "Ozempic",
+        "generic_name": "Semaglutide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 490622991.59,
+        "total_claims": 539014,
+        "avg_spend_per_claim": 910.22309549
+      },
+      {
+        "id": "XARELTO",
+        "brand_name": "Xarelto",
+        "generic_name": "Rivaroxaban",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 483966964.49,
+        "total_claims": 865796,
+        "avg_spend_per_claim": 558.98498548
+      },
+      {
+        "id": "DESCOVY",
+        "brand_name": "Descovy",
+        "generic_name": "Emtricitabine/Tenofov Alafenam",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 478580319.73,
+        "total_claims": 238144,
+        "avg_spend_per_claim": 2009.6257715
+      },
+      {
+        "id": "BASAGLAR KWIKPEN U-100",
+        "brand_name": "Basaglar Kwikpen U-100",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 476395332.44,
+        "total_claims": 1421325,
+        "avg_spend_per_claim": 335.17691762
+      },
+      {
+        "id": "VICTOZA 3-PAK",
+        "brand_name": "Victoza 3-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 469169608.68,
+        "total_claims": 432091,
+        "avg_spend_per_claim": 1085.8120365
+      },
+      {
+        "id": "TRIUMEQ",
+        "brand_name": "Triumeq",
+        "generic_name": "Abacavir/Dolutegravir/Lamivudi",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 462052312.28,
+        "total_claims": 139920,
+        "avg_spend_per_claim": 3302.2606652
+      },
+      {
+        "id": "HUMIRA PEN",
+        "brand_name": "Humira Pen",
+        "generic_name": "Adalimumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 453445183.45,
+        "total_claims": 68392,
+        "avg_spend_per_claim": 6630.0909968
+      },
+      {
+        "id": "COSENTYX SENSOREADY (2 PENS)",
+        "brand_name": "Cosentyx Sensoready (2 Pens)",
+        "generic_name": "Secukinumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 447298655.36,
+        "total_claims": 68574,
+        "avg_spend_per_claim": 6522.8607834
+      },
+      {
+        "id": "REVLIMID",
+        "brand_name": "Revlimid",
+        "generic_name": "Lenalidomide",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 437268427.47,
+        "total_claims": 26453,
+        "avg_spend_per_claim": 16530.012757
+      },
+      {
+        "id": "ALBUTEROL SULFATE HFA",
+        "brand_name": "Albuterol Sulfate HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 435724656.96,
+        "total_claims": 11372634,
+        "avg_spend_per_claim": 38.313433542
+      },
+      {
+        "id": "BUPRENORPHINE-NALOXONE",
+        "brand_name": "Buprenorphine-Naloxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 415688493.53,
+        "total_claims": 4736621,
+        "avg_spend_per_claim": 87.760556213
+      },
+      {
+        "id": "NOVOLOG FLEXPEN",
+        "brand_name": "Novolog Flexpen",
+        "generic_name": "Insulin Aspart",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 408114286.24,
+        "total_claims": 588551,
+        "avg_spend_per_claim": 693.42212695
+      },
+      {
+        "id": "CONCERTA",
+        "brand_name": "Concerta",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 401546133.29,
+        "total_claims": 1010728,
+        "avg_spend_per_claim": 397.28406979
+      },
+      {
+        "id": "IBRANCE",
+        "brand_name": "Ibrance",
+        "generic_name": "Palbociclib",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 387643515.38,
+        "total_claims": 30299,
+        "avg_spend_per_claim": 12793.937601
+      },
+      {
+        "id": "PROAIR HFA",
+        "brand_name": "Proair HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 383660763.35,
+        "total_claims": 4818974,
+        "avg_spend_per_claim": 79.614615756
+      },
+      {
+        "id": "SOFOSBUVIR-VELPATASVIR",
+        "brand_name": "Sofosbuvir-Velpatasvir",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 376848162.73,
+        "total_claims": 48580,
+        "avg_spend_per_claim": 7757.2697145
+      },
+      {
+        "id": "TIVICAY",
+        "brand_name": "Tivicay",
+        "generic_name": "Dolutegravir Sodium",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 372388534.41,
+        "total_claims": 183432,
+        "avg_spend_per_claim": 2030.1176153
+      },
+      {
+        "id": "SODIUM CHLORIDE*",
+        "brand_name": "Sodium Chloride*",
+        "generic_name": "0.9 % Sodium Chloride",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 358056030.32,
+        "total_claims": 2463245,
+        "avg_spend_per_claim": 145.35948731
+      },
+      {
+        "id": "SPIRIVA HANDIHALER",
+        "brand_name": "Spiriva Handihaler",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 357974887.21,
+        "total_claims": 676204,
+        "avg_spend_per_claim": 529.38889331
+      },
+      {
+        "id": "INVEGA TRINZA",
+        "brand_name": "Invega Trinza",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 349050518.93,
+        "total_claims": 51025,
+        "avg_spend_per_claim": 6840.7745013
+      },
+      {
+        "id": "CREON",
+        "brand_name": "Creon",
+        "generic_name": "Lipase/Protease/Amylase",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 346052440.43,
+        "total_claims": 224967,
+        "avg_spend_per_claim": 1538.2364544
+      },
+      {
+        "id": "EPIDIOLEX",
+        "brand_name": "Epidiolex",
+        "generic_name": "Cannabidiol (Cbd)",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 341652213.39,
+        "total_claims": 125964,
+        "avg_spend_per_claim": 2712.3004461
+      },
+      {
+        "id": "XIFAXAN",
+        "brand_name": "Xifaxan",
+        "generic_name": "Rifaximin",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 336048613.23,
+        "total_claims": 147885,
+        "avg_spend_per_claim": 2272.3644266
+      },
+      {
+        "id": "REXULTI",
+        "brand_name": "Rexulti",
+        "generic_name": "Brexpiprazole",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 328465965.77,
+        "total_claims": 270182,
+        "avg_spend_per_claim": 1215.7211279
+      },
+      {
+        "id": "ADDERALL XR",
+        "brand_name": "Adderall XR",
+        "generic_name": "Dextroamphetamine/Amphetamine",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 326213730.0,
+        "total_claims": 1400765,
+        "avg_spend_per_claim": 232.88255346
+      },
+      {
+        "id": "HUMIRA(CF)",
+        "brand_name": "Humira(Cf)",
+        "generic_name": "Adalimumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 310266150.62,
+        "total_claims": 44503,
+        "avg_spend_per_claim": 6971.8030384
+      },
+      {
+        "id": "VIVITROL",
+        "brand_name": "Vivitrol",
+        "generic_name": "Naltrexone Microspheres",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 307497544.66,
+        "total_claims": 237556,
+        "avg_spend_per_claim": 1294.4212929
+      },
+      {
+        "id": "FOCALIN XR",
+        "brand_name": "Focalin XR",
+        "generic_name": "Dexmethylphenidate HCl",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 307202483.72,
+        "total_claims": 778506,
+        "avg_spend_per_claim": 394.60515875
+      },
+      {
+        "id": "SYMTUZA",
+        "brand_name": "Symtuza",
+        "generic_name": "Darunavir/Cob/Emtri/Tenof Alaf",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 306059370.24,
+        "total_claims": 75643,
+        "avg_spend_per_claim": 4046.1030134
+      },
+      {
+        "id": "EYLEA",
+        "brand_name": "Eylea",
+        "generic_name": "Aflibercept",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 302990893.98,
+        "total_claims": 174893,
+        "avg_spend_per_claim": 1732.4357978
+      },
+      {
+        "id": "OCREVUS",
+        "brand_name": "Ocrevus",
+        "generic_name": "Ocrelizumab",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 294656824.95,
+        "total_claims": 11874,
+        "avg_spend_per_claim": 24815.296021
+      },
+      {
+        "id": "ODEFSEY",
+        "brand_name": "Odefsey",
+        "generic_name": "Emtricitab/Rilpiviri/Tenof Ala",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 290173247.06,
+        "total_claims": 90595,
+        "avg_spend_per_claim": 3202.9719859
+      },
+      {
+        "id": "ADVAIR DISKUS",
+        "brand_name": "Advair Diskus",
+        "generic_name": "Fluticasone Propion/Salmeterol",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 287430695.25,
+        "total_claims": 657246,
+        "avg_spend_per_claim": 437.3258951
+      },
+      {
+        "id": "ENTRESTO",
+        "brand_name": "Entresto",
+        "generic_name": "Sacubitril/Valsartan",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 280876541.61,
+        "total_claims": 435414,
+        "avg_spend_per_claim": 645.0792616
+      },
+      {
+        "id": "XOLAIR",
+        "brand_name": "Xolair",
+        "generic_name": "Omalizumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 275153155.17,
+        "total_claims": 126787,
+        "avg_spend_per_claim": 2170.2000613
+      },
+      {
+        "id": "EPCLUSA",
+        "brand_name": "Epclusa",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 271186635.49,
+        "total_claims": 11828,
+        "avg_spend_per_claim": 22927.513991
+      },
+      {
+        "id": "INGREZZA",
+        "brand_name": "Ingrezza",
+        "generic_name": "Valbenazine Tosylate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 267941414.57,
+        "total_claims": 40853,
+        "avg_spend_per_claim": 6558.6716905
+      },
+      {
+        "id": "EPOGEN",
+        "brand_name": "Epogen",
+        "generic_name": "Epoetin Alfa",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 267624246.1,
+        "total_claims": 1775337,
+        "avg_spend_per_claim": 150.74560272
+      },
+      {
+        "id": "PULMOZYME",
+        "brand_name": "Pulmozyme",
+        "generic_name": "Dornase Alfa",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 265335926.83,
+        "total_claims": 64052,
+        "avg_spend_per_claim": 4142.5080689
+      },
+      {
+        "id": "HUMALOG KWIKPEN U-100",
+        "brand_name": "Humalog Kwikpen U-100",
+        "generic_name": "Insulin Lispro",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 263568462.86,
+        "total_claims": 423484,
+        "avg_spend_per_claim": 622.38115929
+      },
+      {
+        "id": "HEPARIN SODIUM",
+        "brand_name": "Heparin Sodium",
+        "generic_name": "Heparin Sodium,Porcine",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 261963682.85,
+        "total_claims": 1472862,
+        "avg_spend_per_claim": 177.86030385
+      },
+      {
+        "id": "EPINEPHRINE",
+        "brand_name": "Epinephrine",
+        "generic_name": "Epinephrine",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 258954593.72,
+        "total_claims": 911230,
+        "avg_spend_per_claim": 284.18137432
+      },
+      {
+        "id": "SYNAGIS",
+        "brand_name": "Synagis",
+        "generic_name": "Palivizumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 256933270.12,
+        "total_claims": 93756,
+        "avg_spend_per_claim": 2740.4461594
+      },
+      {
+        "id": "ARISTADA",
+        "brand_name": "Aristada",
+        "generic_name": "Aripiprazole Lauroxil",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 254484541.52,
+        "total_claims": 100432,
+        "avg_spend_per_claim": 2533.8989716
+      },
+      {
+        "id": "HUMALOG",
+        "brand_name": "Humalog",
+        "generic_name": "Insulin Lispro",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 253511570.88,
+        "total_claims": 470497,
+        "avg_spend_per_claim": 538.81655118
+      },
+      {
+        "id": "LINZESS",
+        "brand_name": "Linzess",
+        "generic_name": "Linaclotide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 252445552.31,
+        "total_claims": 486232,
+        "avg_spend_per_claim": 519.18745025
+      },
+      {
+        "id": "FARXIGA",
+        "brand_name": "Farxiga",
+        "generic_name": "Dapagliflozin Propanediol",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 238937904.02,
+        "total_claims": 382798,
+        "avg_spend_per_claim": 624.18796342
+      },
+      {
+        "id": "LEVEMIR FLEXTOUCH",
+        "brand_name": "Levemir Flextouch",
+        "generic_name": "Insulin Detemir",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 238120331.39,
+        "total_claims": 426674,
+        "avg_spend_per_claim": 558.08493461
+      },
+      {
+        "id": "EXONDYS-51",
+        "brand_name": "Exondys-51",
+        "generic_name": "Eteplirsen",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 232605759.18,
+        "total_claims": 8588,
+        "avg_spend_per_claim": 27084.974287
+      },
+      {
+        "id": "BUDESONIDE-FORMOTEROL FUMARATE",
+        "brand_name": "Budesonide-Formoterol Fumarate",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 232338936.52,
+        "total_claims": 871004,
+        "avg_spend_per_claim": 266.74841507
+      },
+      {
+        "id": "OPDIVO",
+        "brand_name": "Opdivo",
+        "generic_name": "Nivolumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 231657304.17,
+        "total_claims": 32899,
+        "avg_spend_per_claim": 7041.4694723
+      },
+      {
+        "id": "LANTUS",
+        "brand_name": "Lantus",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 230123083.01,
+        "total_claims": 539763,
+        "avg_spend_per_claim": 426.34097374
+      },
+      {
+        "id": "SPRYCEL",
+        "brand_name": "Sprycel",
+        "generic_name": "Dasatinib",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 227846917.27,
+        "total_claims": 17857,
+        "avg_spend_per_claim": 12759.529443
+      },
+      {
+        "id": "SPIRIVA RESPIMAT",
+        "brand_name": "Spiriva Respimat",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 224587367.06,
+        "total_claims": 468774,
+        "avg_spend_per_claim": 479.09518672
+      },
+      {
+        "id": "ONDANSETRON HCL",
+        "brand_name": "Ondansetron HCl",
+        "generic_name": "Ondansetron HCl/PF",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 220162149.64,
+        "total_claims": 1558642,
+        "avg_spend_per_claim": 141.25254525
+      },
+      {
+        "id": "BOTOX",
+        "brand_name": "Botox",
+        "generic_name": "Onabotulinumtoxina",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 207727057.32,
+        "total_claims": 235690,
+        "avg_spend_per_claim": 881.35711027
+      },
+      {
+        "id": "GABAPENTIN",
+        "brand_name": "Gabapentin",
+        "generic_name": "Gabapentin",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 206616860.81,
+        "total_claims": 13444525,
+        "avg_spend_per_claim": 15.368104177
+      },
+      {
+        "id": "REMICADE",
+        "brand_name": "Remicade",
+        "generic_name": "Infliximab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 205595691.72,
+        "total_claims": 62288,
+        "avg_spend_per_claim": 3300.727134
+      },
+      {
+        "id": "VENOFER",
+        "brand_name": "Venofer",
+        "generic_name": "Iron Sucrose Complex",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 203811501.11,
+        "total_claims": 1241243,
+        "avg_spend_per_claim": 164.19951702
+      },
+      {
+        "id": "RAVICTI",
+        "brand_name": "Ravicti",
+        "generic_name": "Glycerol Phenylbutyrate",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 202565777.81,
+        "total_claims": 3688,
+        "avg_spend_per_claim": 54925.644742
+      },
+      {
+        "id": "SABRIL",
+        "brand_name": "Sabril",
+        "generic_name": "Vigabatrin",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 200380948.66,
+        "total_claims": 8815,
+        "avg_spend_per_claim": 22731.814936
+      },
+      {
+        "id": "NOVOSEVEN RT",
+        "brand_name": "Novoseven RT",
+        "generic_name": "Coagulation Factor VIIA,Recomb",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 200364035.31,
+        "total_claims": 2670,
+        "avg_spend_per_claim": 75042.709854
+      },
+      {
+        "id": "TALTZ AUTOINJECTOR",
+        "brand_name": "Taltz Autoinjector",
+        "generic_name": "Ixekizumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 198204007.84,
+        "total_claims": 29772,
+        "avg_spend_per_claim": 6657.3964745
+      },
+      {
+        "id": "NOVOLOG",
+        "brand_name": "Novolog",
+        "generic_name": "Insulin Aspart",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 197073174.28,
+        "total_claims": 281409,
+        "avg_spend_per_claim": 700.3087118
+      },
+      {
+        "id": "ADVATE",
+        "brand_name": "Advate",
+        "generic_name": "Antihemophil.FVIII,Full Length",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 196956167.96,
+        "total_claims": 9444,
+        "avg_spend_per_claim": 20855.163909
+      },
+      {
+        "id": "HECTOROL",
+        "brand_name": "Hectorol",
+        "generic_name": "Doxercalciferol",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 196033244.31,
+        "total_claims": 1475879,
+        "avg_spend_per_claim": 132.82473991
+      },
+      {
+        "id": "OTEZLA",
+        "brand_name": "Otezla",
+        "generic_name": "Apremilast",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 195486148.38,
+        "total_claims": 51698,
+        "avg_spend_per_claim": 3781.3096905
+      },
+      {
+        "id": "SUBLOCADE",
+        "brand_name": "Sublocade",
+        "generic_name": "Buprenorphine",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 193250905.46,
+        "total_claims": 113469,
+        "avg_spend_per_claim": 1703.1163178
+      },
+      {
+        "id": "ENTYVIO",
+        "brand_name": "Entyvio",
+        "generic_name": "Vedolizumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 192878330.07,
+        "total_claims": 32387,
+        "avg_spend_per_claim": 5955.4244008
+      },
+      {
+        "id": "VICTOZA 2-PAK",
+        "brand_name": "Victoza 2-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 192539534.54,
+        "total_claims": 268599,
+        "avg_spend_per_claim": 716.82893287
+      },
+      {
+        "id": "DUPIXENT PEN",
+        "brand_name": "Dupixent Pen",
+        "generic_name": "Dupilumab",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 185542686.05,
+        "total_claims": 58761,
+        "avg_spend_per_claim": 3157.5821727
+      },
+      {
+        "id": "TRINTELLIX",
+        "brand_name": "Trintellix",
+        "generic_name": "Vortioxetine Hydrobromide",
+        "year": 2021,
+        "tier": "specialty",
+        "total_spend": 181585224.92,
+        "total_claims": 408924,
+        "avg_spend_per_claim": 444.05616917
+      },
+      {
+        "id": "EVRYSDI",
+        "brand_name": "Evrysdi",
+        "generic_name": "Risdiplam",
+        "year": 2021,
+        "tier": "extreme_specialty",
+        "total_spend": 179836261.95,
+        "total_claims": 8612,
+        "avg_spend_per_claim": 20882.055498
+      },
+      {
+        "id": "ATORVASTATIN CALCIUM",
+        "brand_name": "Atorvastatin Calcium",
+        "generic_name": "Atorvastatin Calcium",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 146337359.33,
+        "total_claims": 14525480,
+        "avg_spend_per_claim": 10.0745283
+      },
+      {
+        "id": "LEVOTHYROXINE SODIUM*",
+        "brand_name": "Levothyroxine Sodium*",
+        "generic_name": "Levothyroxine Sodium",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 124716361.89,
+        "total_claims": 8522762,
+        "avg_spend_per_claim": 14.633326836
+      },
+      {
+        "id": "FLUTICASONE PROPIONATE*",
+        "brand_name": "Fluticasone Propionate*",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 112167208.16,
+        "total_claims": 9301016,
+        "avg_spend_per_claim": 12.059672638
+      },
+      {
+        "id": "IBUPROFEN",
+        "brand_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 99912430.28,
+        "total_claims": 12579781,
+        "avg_spend_per_claim": 7.9423028334
+      },
+      {
+        "id": "SERTRALINE HCL",
+        "brand_name": "Sertraline HCl",
+        "generic_name": "Sertraline HCl",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 89047266.59,
+        "total_claims": 9644106,
+        "avg_spend_per_claim": 9.2333355305
+      },
+      {
+        "id": "OMEPRAZOLE",
+        "brand_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 83141739.57,
+        "total_claims": 10974911,
+        "avg_spend_per_claim": 7.5756185695
+      },
+      {
+        "id": "MONTELUKAST SODIUM",
+        "brand_name": "Montelukast Sodium",
+        "generic_name": "Montelukast Sodium",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 81979318.7,
+        "total_claims": 7792824,
+        "avg_spend_per_claim": 10.519847324
+      },
+      {
+        "id": "TRAZODONE HCL",
+        "brand_name": "Trazodone HCl",
+        "generic_name": "Trazodone HCl",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 75121746.13,
+        "total_claims": 7950481,
+        "avg_spend_per_claim": 9.4487045664
+      },
+      {
+        "id": "AMOXICILLIN",
+        "brand_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 72082466.37,
+        "total_claims": 10379204,
+        "avg_spend_per_claim": 6.9448934976
+      },
+      {
+        "id": "LISINOPRIL",
+        "brand_name": "Lisinopril",
+        "generic_name": "Lisinopril",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 72044023.83,
+        "total_claims": 10188088,
+        "avg_spend_per_claim": 7.0713978747
+      },
+      {
+        "id": "AMLODIPINE BESYLATE",
+        "brand_name": "Amlodipine Besylate",
+        "generic_name": "Amlodipine Besylate",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 65845713.12,
+        "total_claims": 9660863,
+        "avg_spend_per_claim": 6.815717511
+      },
+      {
+        "id": "METFORMIN HCL",
+        "brand_name": "Metformin HCl",
+        "generic_name": "Metformin HCl",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 60495059.75,
+        "total_claims": 9084808,
+        "avg_spend_per_claim": 6.6589255106
+      },
+      {
+        "id": "VITAMIN D2",
+        "brand_name": "Vitamin D2",
+        "generic_name": "Ergocalciferol (Vitamin D2)",
+        "year": 2021,
+        "tier": "generic",
+        "total_spend": 37236986.04,
+        "total_claims": 8366356,
+        "avg_spend_per_claim": 4.4508010465
+      }
+    ],
+    "2022": [
+      {
+        "id": "HUMIRA(CF) PEN",
+        "brand_name": "Humira(Cf) Pen",
+        "generic_name": "Adalimumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 3555362331.7,
+        "total_claims": 440567,
+        "avg_spend_per_claim": 8069.9696793
+      },
+      {
+        "id": "BIKTARVY",
+        "brand_name": "Biktarvy",
+        "generic_name": "Bictegrav/Emtricit/Tenofov Ala",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 2751083863.7,
+        "total_claims": 741829,
+        "avg_spend_per_claim": 3708.5148515
+      },
+      {
+        "id": "TRULICITY",
+        "brand_name": "Trulicity",
+        "generic_name": "Dulaglutide",
+        "year": 2022,
+        "tier": "hero_specialty",
+        "total_spend": 2130924057.1,
+        "total_claims": 2171166,
+        "avg_spend_per_claim": 981.46528507,
+        "story_blurb": "GLP-1 drug that reshaped diabetes care."
+      },
+      {
+        "id": "LATUDA",
+        "brand_name": "Latuda",
+        "generic_name": "Lurasidone HCl",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 1728488542.2,
+        "total_claims": 1174564,
+        "avg_spend_per_claim": 1471.6001361
+      },
+      {
+        "id": "INVEGA SUSTENNA",
+        "brand_name": "Invega Sustenna",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 1459605908.0,
+        "total_claims": 590148,
+        "avg_spend_per_claim": 2473.2879006
+      },
+      {
+        "id": "STELARA*",
+        "brand_name": "Stelara*",
+        "generic_name": "Ustekinumab",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 1433605152.8,
+        "total_claims": 65188,
+        "avg_spend_per_claim": 21991.856673
+      },
+      {
+        "id": "TRIKAFTA",
+        "brand_name": "Trikafta",
+        "generic_name": "Elexacaftor/Tezacaftor/IVacaft",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 1433011250.4,
+        "total_claims": 57779,
+        "avg_spend_per_claim": 24801.593146
+      },
+      {
+        "id": "VYVANSE",
+        "brand_name": "Vyvanse",
+        "generic_name": "Lisdexamfetamine Dimesylate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 1274768470.1,
+        "total_claims": 3757653,
+        "avg_spend_per_claim": 339.2459256
+      },
+      {
+        "id": "JARDIANCE",
+        "brand_name": "Jardiance",
+        "generic_name": "Empagliflozin",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 1247002096.5,
+        "total_claims": 1674025,
+        "avg_spend_per_claim": 744.91246937
+      },
+      {
+        "id": "ELIQUIS",
+        "brand_name": "Eliquis",
+        "generic_name": "Apixaban",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 1027452623.1,
+        "total_claims": 1822977,
+        "avg_spend_per_claim": 563.61249929
+      },
+      {
+        "id": "SUBOXONE",
+        "brand_name": "Suboxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 996595135.37,
+        "total_claims": 3372039,
+        "avg_spend_per_claim": 295.54674052
+      },
+      {
+        "id": "LANTUS SOLOSTAR",
+        "brand_name": "Lantus Solostar",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 968598762.4,
+        "total_claims": 2037037,
+        "avg_spend_per_claim": 475.49394655
+      },
+      {
+        "id": "OZEMPIC",
+        "brand_name": "Ozempic",
+        "generic_name": "Semaglutide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 957074406.53,
+        "total_claims": 989414,
+        "avg_spend_per_claim": 967.31439673
+      },
+      {
+        "id": "VRAYLAR",
+        "brand_name": "Vraylar",
+        "generic_name": "Cariprazine HCl",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 857030163.11,
+        "total_claims": 675143,
+        "avg_spend_per_claim": 1269.4053898
+      },
+      {
+        "id": "HEMLIBRA",
+        "brand_name": "Hemlibra",
+        "generic_name": "Emicizumab-Kxwh",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 811709521.65,
+        "total_claims": 28160,
+        "avg_spend_per_claim": 28824.91199
+      },
+      {
+        "id": "KEYTRUDA",
+        "brand_name": "Keytruda",
+        "generic_name": "Pembrolizumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 758307845.0,
+        "total_claims": 79660,
+        "avg_spend_per_claim": 9519.3051092
+      },
+      {
+        "id": "ENBREL SURECLICK",
+        "brand_name": "Enbrel Sureclick",
+        "generic_name": "Etanercept",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 743613605.27,
+        "total_claims": 114343,
+        "avg_spend_per_claim": 6503.3592373
+      },
+      {
+        "id": "SYMBICORT",
+        "brand_name": "Symbicort",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 715060692.46,
+        "total_claims": 1838849,
+        "avg_spend_per_claim": 388.86319239
+      },
+      {
+        "id": "JANUVIA",
+        "brand_name": "Januvia",
+        "generic_name": "Sitagliptin Phosphate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 683015291.56,
+        "total_claims": 1006634,
+        "avg_spend_per_claim": 678.51402949
+      },
+      {
+        "id": "ABILIFY MAINTENA",
+        "brand_name": "Abilify Maintena",
+        "generic_name": "Aripiprazole",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 679869052.54,
+        "total_claims": 293978,
+        "avg_spend_per_claim": 2312.6528262
+      },
+      {
+        "id": "MAVYRET",
+        "brand_name": "Mavyret",
+        "generic_name": "Glecaprevir/Pibrentasvir",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 666505496.52,
+        "total_claims": 52010,
+        "avg_spend_per_claim": 12814.948981
+      },
+      {
+        "id": "FLOVENT HFA",
+        "brand_name": "Flovent HFA",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 656951503.51,
+        "total_claims": 2487174,
+        "avg_spend_per_claim": 264.13572332
+      },
+      {
+        "id": "DUPIXENT SYRINGE",
+        "brand_name": "Dupixent Syringe",
+        "generic_name": "Dupilumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 620667188.53,
+        "total_claims": 188802,
+        "avg_spend_per_claim": 3287.3973185
+      },
+      {
+        "id": "NORDITROPIN FLEXPRO",
+        "brand_name": "Norditropin Flexpro",
+        "generic_name": "Somatropin",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 581259042.17,
+        "total_claims": 120378,
+        "avg_spend_per_claim": 4828.6152135
+      },
+      {
+        "id": "GENVOYA",
+        "brand_name": "Genvoya",
+        "generic_name": "Elviteg/Cob/Emtri/Tenof Alafen",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 574359046.87,
+        "total_claims": 153515,
+        "avg_spend_per_claim": 3741.3871405
+      },
+      {
+        "id": "COSENTYX SENSOREADY (2 PENS)",
+        "brand_name": "Cosentyx Sensoready (2 Pens)",
+        "generic_name": "Secukinumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 539582685.87,
+        "total_claims": 75681,
+        "avg_spend_per_claim": 7129.6981524
+      },
+      {
+        "id": "DUPIXENT PEN",
+        "brand_name": "Dupixent Pen",
+        "generic_name": "Dupilumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 532999871.06,
+        "total_claims": 158673,
+        "avg_spend_per_claim": 3359.1088028
+      },
+      {
+        "id": "XARELTO",
+        "brand_name": "Xarelto",
+        "generic_name": "Rivaroxaban",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 520374900.7,
+        "total_claims": 861268,
+        "avg_spend_per_claim": 604.19625564
+      },
+      {
+        "id": "CONCERTA",
+        "brand_name": "Concerta",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 511276975.84,
+        "total_claims": 1249903,
+        "avg_spend_per_claim": 409.05332321
+      },
+      {
+        "id": "SODIUM CHLORIDE*",
+        "brand_name": "Sodium Chloride*",
+        "generic_name": "0.9 % Sodium Chloride",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 510046931.58,
+        "total_claims": 2689327,
+        "avg_spend_per_claim": 189.655974
+      },
+      {
+        "id": "DESCOVY",
+        "brand_name": "Descovy",
+        "generic_name": "Emtricitabine/Tenofov Alafenam",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 507097272.6,
+        "total_claims": 236759,
+        "avg_spend_per_claim": 2141.8289172
+      },
+      {
+        "id": "FARXIGA",
+        "brand_name": "Farxiga",
+        "generic_name": "Dapagliflozin Propanediol",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 454534449.82,
+        "total_claims": 685620,
+        "avg_spend_per_claim": 662.95389548
+      },
+      {
+        "id": "VICTOZA 3-PAK",
+        "brand_name": "Victoza 3-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 448377220.43,
+        "total_claims": 392118,
+        "avg_spend_per_claim": 1143.4752305
+      },
+      {
+        "id": "HUMIRA PEN",
+        "brand_name": "Humira Pen",
+        "generic_name": "Adalimumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 437171822.07,
+        "total_claims": 59616,
+        "avg_spend_per_claim": 7333.1290605
+      },
+      {
+        "id": "EPIDIOLEX",
+        "brand_name": "Epidiolex",
+        "generic_name": "Cannabidiol (Cbd)",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 431449594.74,
+        "total_claims": 139706,
+        "avg_spend_per_claim": 3088.2681828
+      },
+      {
+        "id": "REVLIMID",
+        "brand_name": "Revlimid",
+        "generic_name": "Lenalidomide",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 430424535.68,
+        "total_claims": 24855,
+        "avg_spend_per_claim": 17317.422478
+      },
+      {
+        "id": "ENTRESTO",
+        "brand_name": "Entresto",
+        "generic_name": "Sacubitril/Valsartan",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 426281339.56,
+        "total_claims": 593203,
+        "avg_spend_per_claim": 718.60954776
+      },
+      {
+        "id": "BUPRENORPHINE-NALOXONE",
+        "brand_name": "Buprenorphine-Naloxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 418893053.39,
+        "total_claims": 4876047,
+        "avg_spend_per_claim": 85.908329717
+      },
+      {
+        "id": "ADDERALL XR",
+        "brand_name": "Adderall XR",
+        "generic_name": "Dextroamphetamine/Amphetamine",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 409626979.08,
+        "total_claims": 1786774,
+        "avg_spend_per_claim": 229.25505916
+      },
+      {
+        "id": "TRIUMEQ",
+        "brand_name": "Triumeq",
+        "generic_name": "Abacavir/Dolutegravir/Lamivudi",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 407247364.53,
+        "total_claims": 117277,
+        "avg_spend_per_claim": 3472.5254272
+      },
+      {
+        "id": "REXULTI",
+        "brand_name": "Rexulti",
+        "generic_name": "Brexpiprazole",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 397587767.79,
+        "total_claims": 306099,
+        "avg_spend_per_claim": 1298.8862028
+      },
+      {
+        "id": "BASAGLAR KWIKPEN U-100",
+        "brand_name": "Basaglar Kwikpen U-100",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 395996200.44,
+        "total_claims": 1130978,
+        "avg_spend_per_claim": 350.13607731
+      },
+      {
+        "id": "PROAIR HFA",
+        "brand_name": "Proair HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 394078981.82,
+        "total_claims": 4674419,
+        "avg_spend_per_claim": 84.305446692
+      },
+      {
+        "id": "SOFOSBUVIR-VELPATASVIR",
+        "brand_name": "Sofosbuvir-Velpatasvir",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 393394808.79,
+        "total_claims": 49557,
+        "avg_spend_per_claim": 7938.2288837
+      },
+      {
+        "id": "IBRANCE",
+        "brand_name": "Ibrance",
+        "generic_name": "Palbociclib",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 391876585.99,
+        "total_claims": 28409,
+        "avg_spend_per_claim": 13794.099968
+      },
+      {
+        "id": "ALBUTEROL SULFATE HFA",
+        "brand_name": "Albuterol Sulfate HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 387193217.62,
+        "total_claims": 10830152,
+        "avg_spend_per_claim": 35.75141121
+      },
+      {
+        "id": "CREON",
+        "brand_name": "Creon",
+        "generic_name": "Lipase/Protease/Amylase",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 383968177.18,
+        "total_claims": 227434,
+        "avg_spend_per_claim": 1688.2619889
+      },
+      {
+        "id": "XIFAXAN",
+        "brand_name": "Xifaxan",
+        "generic_name": "Rifaximin",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 383198307.1,
+        "total_claims": 151505,
+        "avg_spend_per_claim": 2529.2782885
+      },
+      {
+        "id": "INVEGA TRINZA",
+        "brand_name": "Invega Trinza",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 382341673.93,
+        "total_claims": 52456,
+        "avg_spend_per_claim": 7288.8072657
+      },
+      {
+        "id": "INGREZZA",
+        "brand_name": "Ingrezza",
+        "generic_name": "Valbenazine Tosylate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 379720175.12,
+        "total_claims": 54022,
+        "avg_spend_per_claim": 7028.9914316
+      },
+      {
+        "id": "ADVAIR DISKUS",
+        "brand_name": "Advair Diskus",
+        "generic_name": "Fluticasone Propion/Salmeterol",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 375152511.9,
+        "total_claims": 840756,
+        "avg_spend_per_claim": 446.20854552
+      },
+      {
+        "id": "OCREVUS",
+        "brand_name": "Ocrevus",
+        "generic_name": "Ocrelizumab",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 361099012.34,
+        "total_claims": 13784,
+        "avg_spend_per_claim": 26196.968394
+      },
+      {
+        "id": "EYLEA",
+        "brand_name": "Eylea",
+        "generic_name": "Aflibercept",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 358294778.58,
+        "total_claims": 200799,
+        "avg_spend_per_claim": 1784.3454329
+      },
+      {
+        "id": "NOVOLOG FLEXPEN",
+        "brand_name": "Novolog Flexpen",
+        "generic_name": "Insulin Aspart",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 343637083.22,
+        "total_claims": 511689,
+        "avg_spend_per_claim": 671.57410697
+      },
+      {
+        "id": "HUMIRA(CF)",
+        "brand_name": "Humira(Cf)",
+        "generic_name": "Adalimumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 343096752.12,
+        "total_claims": 45996,
+        "avg_spend_per_claim": 7459.2736786
+      },
+      {
+        "id": "VIVITROL",
+        "brand_name": "Vivitrol",
+        "generic_name": "Naltrexone Microspheres",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 342595060.92,
+        "total_claims": 251535,
+        "avg_spend_per_claim": 1362.0174565
+      },
+      {
+        "id": "TIVICAY",
+        "brand_name": "Tivicay",
+        "generic_name": "Dolutegravir Sodium",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 342053225.68,
+        "total_claims": 160828,
+        "avg_spend_per_claim": 2126.8263342
+      },
+      {
+        "id": "SPIRIVA HANDIHALER",
+        "brand_name": "Spiriva Handihaler",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 334294072.04,
+        "total_claims": 601468,
+        "avg_spend_per_claim": 555.79693689
+      },
+      {
+        "id": "VIMPAT*",
+        "brand_name": "Vimpat*",
+        "generic_name": "Lacosamide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 331079894.3,
+        "total_claims": 323224,
+        "avg_spend_per_claim": 1024.3047988
+      },
+      {
+        "id": "SYMTUZA",
+        "brand_name": "Symtuza",
+        "generic_name": "Darunavir/Cob/Emtri/Tenof Alaf",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 329938450.98,
+        "total_claims": 76906,
+        "avg_spend_per_claim": 4290.1522765
+      },
+      {
+        "id": "XOLAIR",
+        "brand_name": "Xolair",
+        "generic_name": "Omalizumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 316349654.21,
+        "total_claims": 142194,
+        "avg_spend_per_claim": 2224.774985
+      },
+      {
+        "id": "LINZESS",
+        "brand_name": "Linzess",
+        "generic_name": "Linaclotide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 309986542.67,
+        "total_claims": 559151,
+        "avg_spend_per_claim": 554.38788926
+      },
+      {
+        "id": "TALTZ AUTOINJECTOR",
+        "brand_name": "Taltz Autoinjector",
+        "generic_name": "Ixekizumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 305040329.25,
+        "total_claims": 45459,
+        "avg_spend_per_claim": 6710.229641
+      },
+      {
+        "id": "FOCALIN XR",
+        "brand_name": "Focalin XR",
+        "generic_name": "Dexmethylphenidate HCl",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 293912110.93,
+        "total_claims": 739782,
+        "avg_spend_per_claim": 397.29556941
+      },
+      {
+        "id": "EPOGEN",
+        "brand_name": "Epogen",
+        "generic_name": "Epoetin Alfa",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 290686778.96,
+        "total_claims": 1684233,
+        "avg_spend_per_claim": 172.59297197
+      },
+      {
+        "id": "SUBLOCADE",
+        "brand_name": "Sublocade",
+        "generic_name": "Buprenorphine",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 289467607.38,
+        "total_claims": 163221,
+        "avg_spend_per_claim": 1773.4703707
+      },
+      {
+        "id": "ARISTADA",
+        "brand_name": "Aristada",
+        "generic_name": "Aripiprazole Lauroxil",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 287955045.05,
+        "total_claims": 110651,
+        "avg_spend_per_claim": 2602.3718272
+      },
+      {
+        "id": "ODEFSEY",
+        "brand_name": "Odefsey",
+        "generic_name": "Emtricitab/Rilpiviri/Tenof Ala",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 277693578.18,
+        "total_claims": 81554,
+        "avg_spend_per_claim": 3405.0270763
+      },
+      {
+        "id": "SKYRIZI PEN",
+        "brand_name": "Skyrizi Pen",
+        "generic_name": "Risankizumab-Rzaa",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 269873729.16,
+        "total_claims": 14730,
+        "avg_spend_per_claim": 18321.366542
+      },
+      {
+        "id": "TRELEGY ELLIPTA",
+        "brand_name": "Trelegy Ellipta",
+        "generic_name": "Fluticasone/Umeclidin/Vilanter",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 266729856.17,
+        "total_claims": 413555,
+        "avg_spend_per_claim": 644.96827791
+      },
+      {
+        "id": "OTEZLA",
+        "brand_name": "Otezla",
+        "generic_name": "Apremilast",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 262688509.31,
+        "total_claims": 62064,
+        "avg_spend_per_claim": 4232.5423645
+      },
+      {
+        "id": "PULMOZYME",
+        "brand_name": "Pulmozyme",
+        "generic_name": "Dornase Alfa",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 257121485.41,
+        "total_claims": 60798,
+        "avg_spend_per_claim": 4229.110915
+      },
+      {
+        "id": "HUMALOG KWIKPEN U-100",
+        "brand_name": "Humalog Kwikpen U-100",
+        "generic_name": "Insulin Lispro",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 256914043.01,
+        "total_claims": 396331,
+        "avg_spend_per_claim": 648.23100643
+      },
+      {
+        "id": "SPRYCEL",
+        "brand_name": "Sprycel",
+        "generic_name": "Dasatinib",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 256480793.58,
+        "total_claims": 18771,
+        "avg_spend_per_claim": 13663.672345
+      },
+      {
+        "id": "EXONDYS-51",
+        "brand_name": "Exondys-51",
+        "generic_name": "Eteplirsen",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 253192608.08,
+        "total_claims": 9977,
+        "avg_spend_per_claim": 25377.629356
+      },
+      {
+        "id": "SPIRIVA RESPIMAT",
+        "brand_name": "Spiriva Respimat",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 251293817.36,
+        "total_claims": 489012,
+        "avg_spend_per_claim": 513.88067647
+      },
+      {
+        "id": "SYNAGIS",
+        "brand_name": "Synagis",
+        "generic_name": "Palivizumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 250353631.62,
+        "total_claims": 88169,
+        "avg_spend_per_claim": 2839.4745502
+      },
+      {
+        "id": "EVRYSDI",
+        "brand_name": "Evrysdi",
+        "generic_name": "Risdiplam",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 246744765.39,
+        "total_claims": 11298,
+        "avg_spend_per_claim": 21839.685377
+      },
+      {
+        "id": "HUMALOG",
+        "brand_name": "Humalog",
+        "generic_name": "Insulin Lispro",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 246321605.13,
+        "total_claims": 406077,
+        "avg_spend_per_claim": 606.58841828
+      },
+      {
+        "id": "OPDIVO",
+        "brand_name": "Opdivo",
+        "generic_name": "Nivolumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 245016119.79,
+        "total_claims": 34819,
+        "avg_spend_per_claim": 7036.8511385
+      },
+      {
+        "id": "LEVEMIR FLEXTOUCH",
+        "brand_name": "Levemir Flextouch",
+        "generic_name": "Insulin Detemir",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 242301895.34,
+        "total_claims": 429714,
+        "avg_spend_per_claim": 563.86781753
+      },
+      {
+        "id": "TREMFYA",
+        "brand_name": "Tremfya",
+        "generic_name": "Guselkumab",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 242264047.78,
+        "total_claims": 19362,
+        "avg_spend_per_claim": 12512.346234
+      },
+      {
+        "id": "EPINEPHRINE",
+        "brand_name": "Epinephrine",
+        "generic_name": "Epinephrine",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 241179436.91,
+        "total_claims": 888809,
+        "avg_spend_per_claim": 271.35125422
+      },
+      {
+        "id": "BOTOX",
+        "brand_name": "Botox",
+        "generic_name": "Onabotulinumtoxina",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 241150298.09,
+        "total_claims": 269499,
+        "avg_spend_per_claim": 894.80962115
+      },
+      {
+        "id": "ONDANSETRON HCL",
+        "brand_name": "Ondansetron HCl",
+        "generic_name": "Ondansetron HCl/PF",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 238028840.76,
+        "total_claims": 1699003,
+        "avg_spend_per_claim": 140.09912917
+      },
+      {
+        "id": "BUDESONIDE-FORMOTEROL FUMARATE",
+        "brand_name": "Budesonide-Formoterol Fumarate",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 237380892.82,
+        "total_claims": 913903,
+        "avg_spend_per_claim": 259.74407877
+      },
+      {
+        "id": "NURTEC ODT",
+        "brand_name": "Nurtec ODT",
+        "generic_name": "Rimegepant Sulfate",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 236399363.49,
+        "total_claims": 225064,
+        "avg_spend_per_claim": 1050.3650672
+      },
+      {
+        "id": "RAVICTI",
+        "brand_name": "Ravicti",
+        "generic_name": "Glycerol Phenylbutyrate",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 225354966.78,
+        "total_claims": 4102,
+        "avg_spend_per_claim": 54937.827104
+      },
+      {
+        "id": "ENTYVIO",
+        "brand_name": "Entyvio",
+        "generic_name": "Vedolizumab",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 222331835.86,
+        "total_claims": 35742,
+        "avg_spend_per_claim": 6220.4643238
+      },
+      {
+        "id": "UPTRAVI",
+        "brand_name": "Uptravi",
+        "generic_name": "Selexipag",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 221434404.09,
+        "total_claims": 10728,
+        "avg_spend_per_claim": 20640.790836
+      },
+      {
+        "id": "GABAPENTIN",
+        "brand_name": "Gabapentin",
+        "generic_name": "Gabapentin",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 213218229.91,
+        "total_claims": 13449573,
+        "avg_spend_per_claim": 15.853159793
+      },
+      {
+        "id": "VENOFER",
+        "brand_name": "Venofer",
+        "generic_name": "Iron Sucrose Complex",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 213153176.68,
+        "total_claims": 1294867,
+        "avg_spend_per_claim": 164.61395393
+      },
+      {
+        "id": "SABRIL",
+        "brand_name": "Sabril",
+        "generic_name": "Vigabatrin",
+        "year": 2022,
+        "tier": "extreme_specialty",
+        "total_spend": 208395549.62,
+        "total_claims": 8489,
+        "avg_spend_per_claim": 24548.89264
+      },
+      {
+        "id": "ADVAIR HFA",
+        "brand_name": "Advair HFA",
+        "generic_name": "Fluticasone Propion/Salmeterol",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 207155213.28,
+        "total_claims": 461576,
+        "avg_spend_per_claim": 448.79979306
+      },
+      {
+        "id": "TRINTELLIX",
+        "brand_name": "Trintellix",
+        "generic_name": "Vortioxetine Hydrobromide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 202811998.0,
+        "total_claims": 432867,
+        "avg_spend_per_claim": 468.5319001
+      },
+      {
+        "id": "LANTUS",
+        "brand_name": "Lantus",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 201732982.57,
+        "total_claims": 454297,
+        "avg_spend_per_claim": 444.05528227
+      },
+      {
+        "id": "AUSTEDO",
+        "brand_name": "Austedo",
+        "generic_name": "Deutetrabenazine",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 197949581.85,
+        "total_claims": 33988,
+        "avg_spend_per_claim": 5824.1020904
+      },
+      {
+        "id": "VICTOZA 2-PAK",
+        "brand_name": "Victoza 2-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2022,
+        "tier": "specialty",
+        "total_spend": 193263388.54,
+        "total_claims": 251834,
+        "avg_spend_per_claim": 767.42373365
+      },
+      {
+        "id": "ATORVASTATIN CALCIUM",
+        "brand_name": "Atorvastatin Calcium",
+        "generic_name": "Atorvastatin Calcium",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 164454695.11,
+        "total_claims": 14440181,
+        "avg_spend_per_claim": 11.388686548
+      },
+      {
+        "id": "FLUTICASONE PROPIONATE*",
+        "brand_name": "Fluticasone Propionate*",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 128492097.95,
+        "total_claims": 9905159,
+        "avg_spend_per_claim": 12.972239815
+      },
+      {
+        "id": "IBUPROFEN",
+        "brand_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 128119389.66,
+        "total_claims": 13451000,
+        "avg_spend_per_claim": 9.5248970084
+      },
+      {
+        "id": "LEVOTHYROXINE SODIUM*",
+        "brand_name": "Levothyroxine Sodium*",
+        "generic_name": "Levothyroxine Sodium",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 120025170.91,
+        "total_claims": 8411305,
+        "avg_spend_per_claim": 14.269506445
+      },
+      {
+        "id": "AMOXICILLIN",
+        "brand_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 104384023.08,
+        "total_claims": 12845017,
+        "avg_spend_per_claim": 8.1264215594
+      },
+      {
+        "id": "SERTRALINE HCL",
+        "brand_name": "Sertraline HCl",
+        "generic_name": "Sertraline HCl",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 100258853.84,
+        "total_claims": 9940320,
+        "avg_spend_per_claim": 10.086079104
+      },
+      {
+        "id": "OMEPRAZOLE",
+        "brand_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 90766669.71,
+        "total_claims": 10573993,
+        "avg_spend_per_claim": 8.5839540191
+      },
+      {
+        "id": "MONTELUKAST SODIUM",
+        "brand_name": "Montelukast Sodium",
+        "generic_name": "Montelukast Sodium",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 83943708.43,
+        "total_claims": 7552770,
+        "avg_spend_per_claim": 11.114294283
+      },
+      {
+        "id": "TRAZODONE HCL",
+        "brand_name": "Trazodone HCl",
+        "generic_name": "Trazodone HCl",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 82243938.02,
+        "total_claims": 8007462,
+        "avg_spend_per_claim": 10.270912059
+      },
+      {
+        "id": "LISINOPRIL",
+        "brand_name": "Lisinopril",
+        "generic_name": "Lisinopril",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 80506667.58,
+        "total_claims": 9366056,
+        "avg_spend_per_claim": 8.5955782861
+      },
+      {
+        "id": "AMLODIPINE BESYLATE",
+        "brand_name": "Amlodipine Besylate",
+        "generic_name": "Amlodipine Besylate",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 77721508.69,
+        "total_claims": 9447941,
+        "avg_spend_per_claim": 8.2262906479
+      },
+      {
+        "id": "METFORMIN HCL",
+        "brand_name": "Metformin HCl",
+        "generic_name": "Metformin HCl",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 71779369.36,
+        "total_claims": 8568499,
+        "avg_spend_per_claim": 8.3771229197
+      },
+      {
+        "id": "VITAMIN D2",
+        "brand_name": "Vitamin D2",
+        "generic_name": "Ergocalciferol (Vitamin D2)",
+        "year": 2022,
+        "tier": "generic",
+        "total_spend": 44695338.79,
+        "total_claims": 8168486,
+        "avg_spend_per_claim": 5.4716796711
+      }
+    ],
+    "2023": [
+      {
+        "id": "HUMIRA(CF) PEN",
+        "brand_name": "Humira(Cf) Pen",
+        "generic_name": "Adalimumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 4204799824.2,
+        "total_claims": 471015,
+        "avg_spend_per_claim": 8927.103859
+      },
+      {
+        "id": "BIKTARVY",
+        "brand_name": "Biktarvy",
+        "generic_name": "Bictegrav/Emtricit/Tenofov Ala",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 3162167508.1,
+        "total_claims": 793781,
+        "avg_spend_per_claim": 3983.6774981
+      },
+      {
+        "id": "TRULICITY",
+        "brand_name": "Trulicity",
+        "generic_name": "Dulaglutide",
+        "year": 2023,
+        "tier": "hero_specialty",
+        "total_spend": 2867003543.7,
+        "total_claims": 2784493,
+        "avg_spend_per_claim": 1029.6321606,
+        "story_blurb": "GLP-1 drug that reshaped diabetes care."
+      },
+      {
+        "id": "OZEMPIC",
+        "brand_name": "Ozempic",
+        "generic_name": "Semaglutide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 2085485949.3,
+        "total_claims": 2064001,
+        "avg_spend_per_claim": 1010.4093696
+      },
+      {
+        "id": "JARDIANCE",
+        "brand_name": "Jardiance",
+        "generic_name": "Empagliflozin",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1850522495.3,
+        "total_claims": 2315694,
+        "avg_spend_per_claim": 799.12220495
+      },
+      {
+        "id": "STELARA*",
+        "brand_name": "Stelara*",
+        "generic_name": "Ustekinumab",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 1707876269.4,
+        "total_claims": 74213,
+        "avg_spend_per_claim": 23013.168439
+      },
+      {
+        "id": "INVEGA SUSTENNA",
+        "brand_name": "Invega Sustenna",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1664658924.1,
+        "total_claims": 625992,
+        "avg_spend_per_claim": 2659.233543
+      },
+      {
+        "id": "TRIKAFTA",
+        "brand_name": "Trikafta",
+        "generic_name": "Elexacaftor/Tezacaftor/IVacaft",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 1496213661.2,
+        "total_claims": 60796,
+        "avg_spend_per_claim": 24610.396427
+      },
+      {
+        "id": "VYVANSE",
+        "brand_name": "Vyvanse",
+        "generic_name": "Lisdexamfetamine Dimesylate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1395192924.1,
+        "total_claims": 3904773,
+        "avg_spend_per_claim": 357.30448969
+      },
+      {
+        "id": "VRAYLAR",
+        "brand_name": "Vraylar",
+        "generic_name": "Cariprazine HCl",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1207513544.3,
+        "total_claims": 898411,
+        "avg_spend_per_claim": 1344.0547192
+      },
+      {
+        "id": "ELIQUIS",
+        "brand_name": "Eliquis",
+        "generic_name": "Apixaban",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1184415410.0,
+        "total_claims": 1978244,
+        "avg_spend_per_claim": 598.72058755
+      },
+      {
+        "id": "DUPIXENT PEN",
+        "brand_name": "Dupixent Pen",
+        "generic_name": "Dupilumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 1082354211.9,
+        "total_claims": 295321,
+        "avg_spend_per_claim": 3665.0093014
+      },
+      {
+        "id": "SUBOXONE",
+        "brand_name": "Suboxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 974920632.52,
+        "total_claims": 3060378,
+        "avg_spend_per_claim": 318.5621621
+      },
+      {
+        "id": "HEMLIBRA",
+        "brand_name": "Hemlibra",
+        "generic_name": "Emicizumab-Kxwh",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 927695215.68,
+        "total_claims": 31033,
+        "avg_spend_per_claim": 29893.829655
+      },
+      {
+        "id": "SYMBICORT",
+        "brand_name": "Symbicort",
+        "generic_name": "Budesonide/Formoterol Fumarate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 914050481.91,
+        "total_claims": 2282176,
+        "avg_spend_per_claim": 400.51708629
+      },
+      {
+        "id": "LANTUS SOLOSTAR",
+        "brand_name": "Lantus Solostar",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 900460253.77,
+        "total_claims": 1882293,
+        "avg_spend_per_claim": 478.38474338
+      },
+      {
+        "id": "ENBREL SURECLICK",
+        "brand_name": "Enbrel Sureclick",
+        "generic_name": "Etanercept",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 854166394.28,
+        "total_claims": 121335,
+        "avg_spend_per_claim": 7039.7362202
+      },
+      {
+        "id": "ABILIFY MAINTENA",
+        "brand_name": "Abilify Maintena",
+        "generic_name": "Aripiprazole",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 786232036.53,
+        "total_claims": 320525,
+        "avg_spend_per_claim": 2452.9507418
+      },
+      {
+        "id": "KEYTRUDA",
+        "brand_name": "Keytruda",
+        "generic_name": "Pembrolizumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 777496145.96,
+        "total_claims": 78293,
+        "avg_spend_per_claim": 9930.5959148
+      },
+      {
+        "id": "FARXIGA",
+        "brand_name": "Farxiga",
+        "generic_name": "Dapagliflozin Propanediol",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 757350264.1,
+        "total_claims": 1055606,
+        "avg_spend_per_claim": 717.45543707
+      },
+      {
+        "id": "DUPIXENT SYRINGE",
+        "brand_name": "Dupixent Syringe",
+        "generic_name": "Dupilumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 729440058.69,
+        "total_claims": 207840,
+        "avg_spend_per_claim": 3509.6230691
+      },
+      {
+        "id": "JANUVIA",
+        "brand_name": "Januvia",
+        "generic_name": "Sitagliptin Phosphate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 708432899.91,
+        "total_claims": 957657,
+        "avg_spend_per_claim": 739.75640538
+      },
+      {
+        "id": "MAVYRET",
+        "brand_name": "Mavyret",
+        "generic_name": "Glecaprevir/Pibrentasvir",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 692939290.64,
+        "total_claims": 54252,
+        "avg_spend_per_claim": 12772.603602
+      },
+      {
+        "id": "COSENTYX SENSOREADY (2 PENS)",
+        "brand_name": "Cosentyx Sensoready (2 Pens)",
+        "generic_name": "Secukinumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 650287610.72,
+        "total_claims": 83142,
+        "avg_spend_per_claim": 7821.4092844
+      },
+      {
+        "id": "CONCERTA",
+        "brand_name": "Concerta",
+        "generic_name": "Methylphenidate HCl",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 591661348.49,
+        "total_claims": 1429622,
+        "avg_spend_per_claim": 413.85859233
+      },
+      {
+        "id": "FLOVENT HFA",
+        "brand_name": "Flovent HFA",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 575584013.9,
+        "total_claims": 2166470,
+        "avg_spend_per_claim": 265.67827567
+      },
+      {
+        "id": "LATUDA",
+        "brand_name": "Latuda",
+        "generic_name": "Lurasidone HCl",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 563492212.21,
+        "total_claims": 391150,
+        "avg_spend_per_claim": 1440.6038916
+      },
+      {
+        "id": "ENTRESTO",
+        "brand_name": "Entresto",
+        "generic_name": "Sacubitril/Valsartan",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 553435202.04,
+        "total_claims": 707220,
+        "avg_spend_per_claim": 782.55027013
+      },
+      {
+        "id": "SODIUM CHLORIDE*",
+        "brand_name": "Sodium Chloride*",
+        "generic_name": "0.9 % Sodium Chloride",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 548994204.72,
+        "total_claims": 2812073,
+        "avg_spend_per_claim": 195.22757934
+      },
+      {
+        "id": "SKYRIZI PEN",
+        "brand_name": "Skyrizi Pen",
+        "generic_name": "Risankizumab-Rzaa",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 541599055.62,
+        "total_claims": 28263,
+        "avg_spend_per_claim": 19162.829693
+      },
+      {
+        "id": "WEGOVY",
+        "brand_name": "Wegovy",
+        "generic_name": "Semaglutide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 541318641.59,
+        "total_claims": 409729,
+        "avg_spend_per_claim": 1321.162626
+      },
+      {
+        "id": "XARELTO",
+        "brand_name": "Xarelto",
+        "generic_name": "Rivaroxaban",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 525414679.2,
+        "total_claims": 820286,
+        "avg_spend_per_claim": 640.52620574
+      },
+      {
+        "id": "DESCOVY",
+        "brand_name": "Descovy",
+        "generic_name": "Emtricitabine/Tenofov Alafenam",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 523097208.52,
+        "total_claims": 223071,
+        "avg_spend_per_claim": 2344.9807842
+      },
+      {
+        "id": "SUBLOCADE",
+        "brand_name": "Sublocade",
+        "generic_name": "Buprenorphine",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 502979946.18,
+        "total_claims": 268874,
+        "avg_spend_per_claim": 1870.6901604
+      },
+      {
+        "id": "INGREZZA",
+        "brand_name": "Ingrezza",
+        "generic_name": "Valbenazine Tosylate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 497737261.51,
+        "total_claims": 67321,
+        "avg_spend_per_claim": 7393.4918006
+      },
+      {
+        "id": "GENVOYA",
+        "brand_name": "Genvoya",
+        "generic_name": "Elviteg/Cob/Emtri/Tenof Alafen",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 490985159.31,
+        "total_claims": 121823,
+        "avg_spend_per_claim": 4030.3157804
+      },
+      {
+        "id": "EPIDIOLEX",
+        "brand_name": "Epidiolex",
+        "generic_name": "Cannabidiol (Cbd)",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 477553057.75,
+        "total_claims": 146955,
+        "avg_spend_per_claim": 3249.6550492
+      },
+      {
+        "id": "REXULTI",
+        "brand_name": "Rexulti",
+        "generic_name": "Brexpiprazole",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 471319515.31,
+        "total_claims": 338204,
+        "avg_spend_per_claim": 1393.595331
+      },
+      {
+        "id": "NURTEC ODT",
+        "brand_name": "Nurtec ODT",
+        "generic_name": "Rimegepant Sulfate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 444930747.43,
+        "total_claims": 381697,
+        "avg_spend_per_claim": 1165.6647745
+      },
+      {
+        "id": "INVEGA TRINZA",
+        "brand_name": "Invega Trinza",
+        "generic_name": "Paliperidone Palmitate",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 434141257.29,
+        "total_claims": 55743,
+        "avg_spend_per_claim": 7788.265025
+      },
+      {
+        "id": "ALBUTEROL SULFATE HFA",
+        "brand_name": "Albuterol Sulfate HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 430155471.25,
+        "total_claims": 12044766,
+        "avg_spend_per_claim": 35.713061694
+      },
+      {
+        "id": "TALTZ AUTOINJECTOR",
+        "brand_name": "Taltz Autoinjector",
+        "generic_name": "Ixekizumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 427679980.16,
+        "total_claims": 61509,
+        "avg_spend_per_claim": 6953.1284879
+      },
+      {
+        "id": "SOFOSBUVIR-VELPATASVIR",
+        "brand_name": "Sofosbuvir-Velpatasvir",
+        "generic_name": "Sofosbuvir/Velpatasvir",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 427034352.07,
+        "total_claims": 53610,
+        "avg_spend_per_claim": 7965.572693
+      },
+      {
+        "id": "MOUNJARO",
+        "brand_name": "Mounjaro",
+        "generic_name": "Tirzepatide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 426155516.41,
+        "total_claims": 408495,
+        "avg_spend_per_claim": 1043.2331275
+      },
+      {
+        "id": "XIFAXAN",
+        "brand_name": "Xifaxan",
+        "generic_name": "Rifaximin",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 418963969.28,
+        "total_claims": 156937,
+        "avg_spend_per_claim": 2669.6315673
+      },
+      {
+        "id": "ADVAIR DISKUS",
+        "brand_name": "Advair Diskus",
+        "generic_name": "Fluticasone Propion/Salmeterol",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 408331814.08,
+        "total_claims": 918438,
+        "avg_spend_per_claim": 444.59377125
+      },
+      {
+        "id": "ADDERALL XR",
+        "brand_name": "Adderall XR",
+        "generic_name": "Dextroamphetamine/Amphetamine",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 406085600.22,
+        "total_claims": 1763315,
+        "avg_spend_per_claim": 230.29668563
+      },
+      {
+        "id": "CREON",
+        "brand_name": "Creon",
+        "generic_name": "Lipase/Protease/Amylase",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 405066436.71,
+        "total_claims": 230334,
+        "avg_spend_per_claim": 1758.6046207
+      },
+      {
+        "id": "LINZESS",
+        "brand_name": "Linzess",
+        "generic_name": "Linaclotide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 403242651.92,
+        "total_claims": 690156,
+        "avg_spend_per_claim": 584.27754293
+      },
+      {
+        "id": "HUMIRA PEN",
+        "brand_name": "Humira Pen",
+        "generic_name": "Adalimumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 400153021.52,
+        "total_claims": 50185,
+        "avg_spend_per_claim": 7973.5582648
+      },
+      {
+        "id": "VICTOZA 3-PAK",
+        "brand_name": "Victoza 3-Pak",
+        "generic_name": "Liraglutide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 397695249.4,
+        "total_claims": 337377,
+        "avg_spend_per_claim": 1178.7858965
+      },
+      {
+        "id": "OCREVUS",
+        "brand_name": "Ocrevus",
+        "generic_name": "Ocrelizumab",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 394067126.72,
+        "total_claims": 14161,
+        "avg_spend_per_claim": 27827.634116
+      },
+      {
+        "id": "BUPRENORPHINE-NALOXONE",
+        "brand_name": "Buprenorphine-Naloxone",
+        "generic_name": "Buprenorphine HCl/Naloxone HCl",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 389364329.03,
+        "total_claims": 4425407,
+        "avg_spend_per_claim": 87.983846238
+      },
+      {
+        "id": "TRELEGY ELLIPTA",
+        "brand_name": "Trelegy Ellipta",
+        "generic_name": "Fluticasone/Umeclidin/Vilanter",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 389188004.39,
+        "total_claims": 581131,
+        "avg_spend_per_claim": 669.70787033
+      },
+      {
+        "id": "EYLEA",
+        "brand_name": "Eylea",
+        "generic_name": "Aflibercept",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 381383161.51,
+        "total_claims": 212113,
+        "avg_spend_per_claim": 1798.018799
+      },
+      {
+        "id": "VENTOLIN HFA",
+        "brand_name": "Ventolin HFA",
+        "generic_name": "Albuterol Sulfate",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 370256773.37,
+        "total_claims": 5663818,
+        "avg_spend_per_claim": 65.372293631
+      },
+      {
+        "id": "RINVOQ",
+        "brand_name": "Rinvoq",
+        "generic_name": "Upadacitinib",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 369393361.86,
+        "total_claims": 55649,
+        "avg_spend_per_claim": 6637.9155395
+      },
+      {
+        "id": "VIVITROL",
+        "brand_name": "Vivitrol",
+        "generic_name": "Naltrexone Microspheres",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 368255409.29,
+        "total_claims": 250058,
+        "avg_spend_per_claim": 1472.6799754
+      },
+      {
+        "id": "IBRANCE",
+        "brand_name": "Ibrance",
+        "generic_name": "Palbociclib",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 365933026.6,
+        "total_claims": 24652,
+        "avg_spend_per_claim": 14843.948832
+      },
+      {
+        "id": "HUMIRA(CF)",
+        "brand_name": "Humira(Cf)",
+        "generic_name": "Adalimumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 363607160.55,
+        "total_claims": 45062,
+        "avg_spend_per_claim": 8069.0417769
+      },
+      {
+        "id": "TRIUMEQ",
+        "brand_name": "Triumeq",
+        "generic_name": "Abacavir/Dolutegravir/Lamivudi",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 359531625.14,
+        "total_claims": 95521,
+        "avg_spend_per_claim": 3763.9013949
+      },
+      {
+        "id": "XOLAIR",
+        "brand_name": "Xolair",
+        "generic_name": "Omalizumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 354888914.84,
+        "total_claims": 150312,
+        "avg_spend_per_claim": 2361.0151873
+      },
+      {
+        "id": "SYMTUZA",
+        "brand_name": "Symtuza",
+        "generic_name": "Darunavir/Cob/Emtri/Tenof Alaf",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 341923020.59,
+        "total_claims": 73350,
+        "avg_spend_per_claim": 4661.5272064
+      },
+      {
+        "id": "VERZENIO",
+        "brand_name": "Verzenio",
+        "generic_name": "Abemaciclib",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 330805482.77,
+        "total_claims": 24299,
+        "avg_spend_per_claim": 13613.954598
+      },
+      {
+        "id": "OTEZLA",
+        "brand_name": "Otezla",
+        "generic_name": "Apremilast",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 322849123.93,
+        "total_claims": 70658,
+        "avg_spend_per_claim": 4569.1800494
+      },
+      {
+        "id": "REVLIMID",
+        "brand_name": "Revlimid",
+        "generic_name": "Lenalidomide",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 320024044.05,
+        "total_claims": 18597,
+        "avg_spend_per_claim": 17208.36931
+      },
+      {
+        "id": "TREMFYA",
+        "brand_name": "Tremfya",
+        "generic_name": "Guselkumab",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 319927243.76,
+        "total_claims": 24827,
+        "avg_spend_per_claim": 12886.262688
+      },
+      {
+        "id": "TIVICAY",
+        "brand_name": "Tivicay",
+        "generic_name": "Dolutegravir Sodium",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 316417263.56,
+        "total_claims": 138855,
+        "avg_spend_per_claim": 2278.7603151
+      },
+      {
+        "id": "ARISTADA",
+        "brand_name": "Aristada",
+        "generic_name": "Aripiprazole Lauroxil",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 313052677.55,
+        "total_claims": 116460,
+        "avg_spend_per_claim": 2688.0703894
+      },
+      {
+        "id": "SPRYCEL",
+        "brand_name": "Sprycel",
+        "generic_name": "Dasatinib",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 296067850.71,
+        "total_claims": 20506,
+        "avg_spend_per_claim": 14438.108393
+      },
+      {
+        "id": "NORDITROPIN FLEXPRO",
+        "brand_name": "Norditropin Flexpro",
+        "generic_name": "Somatropin",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 294370622.69,
+        "total_claims": 58501,
+        "avg_spend_per_claim": 5031.890441
+      },
+      {
+        "id": "NOVOLOG FLEXPEN",
+        "brand_name": "Novolog Flexpen",
+        "generic_name": "Insulin Aspart",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 293441917.06,
+        "total_claims": 451138,
+        "avg_spend_per_claim": 650.4482377
+      },
+      {
+        "id": "EVRYSDI",
+        "brand_name": "Evrysdi",
+        "generic_name": "Risdiplam",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 288391261.25,
+        "total_claims": 12502,
+        "avg_spend_per_claim": 23067.610082
+      },
+      {
+        "id": "ONDANSETRON HCL",
+        "brand_name": "Ondansetron HCl",
+        "generic_name": "Ondansetron HCl/PF",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 285826743.41,
+        "total_claims": 1727206,
+        "avg_spend_per_claim": 165.48503387
+      },
+      {
+        "id": "RYBELSUS",
+        "brand_name": "Rybelsus",
+        "generic_name": "Semaglutide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 282682199.61,
+        "total_claims": 243596,
+        "avg_spend_per_claim": 1160.4550141
+      },
+      {
+        "id": "HUMALOG",
+        "brand_name": "Humalog",
+        "generic_name": "Insulin Lispro",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 280745144.93,
+        "total_claims": 459306,
+        "avg_spend_per_claim": 611.23770412
+      },
+      {
+        "id": "BASAGLAR KWIKPEN U-100",
+        "brand_name": "Basaglar Kwikpen U-100",
+        "generic_name": "Insulin Glargine,Hum.Rec.Anlog",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 273967399.22,
+        "total_claims": 741484,
+        "avg_spend_per_claim": 369.48524745
+      },
+      {
+        "id": "HUMALOG KWIKPEN U-100",
+        "brand_name": "Humalog Kwikpen U-100",
+        "generic_name": "Insulin Lispro",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 269682144.06,
+        "total_claims": 418346,
+        "avg_spend_per_claim": 644.63899275
+      },
+      {
+        "id": "SPIRIVA HANDIHALER",
+        "brand_name": "Spiriva Handihaler",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 268729708.17,
+        "total_claims": 470537,
+        "avg_spend_per_claim": 571.11280977
+      },
+      {
+        "id": "AUSTEDO",
+        "brand_name": "Austedo",
+        "generic_name": "Deutetrabenazine",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 265917696.86,
+        "total_claims": 42411,
+        "avg_spend_per_claim": 6270.0171385
+      },
+      {
+        "id": "ODEFSEY",
+        "brand_name": "Odefsey",
+        "generic_name": "Emtricitab/Rilpiviri/Tenof Ala",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 264378671.07,
+        "total_claims": 71690,
+        "avg_spend_per_claim": 3687.8040322
+      },
+      {
+        "id": "SPIRIVA RESPIMAT",
+        "brand_name": "Spiriva Respimat",
+        "generic_name": "Tiotropium Bromide",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 263304510.35,
+        "total_claims": 488336,
+        "avg_spend_per_claim": 539.18717922
+      },
+      {
+        "id": "DOVATO",
+        "brand_name": "Dovato",
+        "generic_name": "Dolutegravir Sodium/Lamivudine",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 259194318.29,
+        "total_claims": 88635,
+        "avg_spend_per_claim": 2924.28858
+      },
+      {
+        "id": "BOTOX",
+        "brand_name": "Botox",
+        "generic_name": "Onabotulinumtoxina",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 258811556.1,
+        "total_claims": 289555,
+        "avg_spend_per_claim": 893.82520108
+      },
+      {
+        "id": "UPTRAVI",
+        "brand_name": "Uptravi",
+        "generic_name": "Selexipag",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 257577766.48,
+        "total_claims": 11872,
+        "avg_spend_per_claim": 21696.240438
+      },
+      {
+        "id": "UBRELVY",
+        "brand_name": "Ubrelvy",
+        "generic_name": "Ubrogepant",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 252709137.05,
+        "total_claims": 232514,
+        "avg_spend_per_claim": 1086.8555745
+      },
+      {
+        "id": "EXONDYS-51",
+        "brand_name": "Exondys-51",
+        "generic_name": "Eteplirsen",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 252262816.46,
+        "total_claims": 9342,
+        "avg_spend_per_claim": 27003.084614
+      },
+      {
+        "id": "FOCALIN XR",
+        "brand_name": "Focalin XR",
+        "generic_name": "Dexmethylphenidate HCl",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 250909457.64,
+        "total_claims": 610848,
+        "avg_spend_per_claim": 410.75596161
+      },
+      {
+        "id": "GENOTROPIN",
+        "brand_name": "Genotropin",
+        "generic_name": "Somatropin",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 250753563.83,
+        "total_claims": 51729,
+        "avg_spend_per_claim": 4847.4465741
+      },
+      {
+        "id": "OPDIVO",
+        "brand_name": "Opdivo",
+        "generic_name": "Nivolumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 246834984.69,
+        "total_claims": 33802,
+        "avg_spend_per_claim": 7302.3781046
+      },
+      {
+        "id": "RAVICTI",
+        "brand_name": "Ravicti",
+        "generic_name": "Glycerol Phenylbutyrate",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 246004163.16,
+        "total_claims": 4333,
+        "avg_spend_per_claim": 56774.558772
+      },
+      {
+        "id": "PULMOZYME",
+        "brand_name": "Pulmozyme",
+        "generic_name": "Dornase Alfa",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 239344634.26,
+        "total_claims": 54219,
+        "avg_spend_per_claim": 4414.4051764
+      },
+      {
+        "id": "KESIMPTA PEN",
+        "brand_name": "Kesimpta Pen",
+        "generic_name": "Ofatumumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 238899009.87,
+        "total_claims": 25976,
+        "avg_spend_per_claim": 9196.9129146
+      },
+      {
+        "id": "PROMACTA",
+        "brand_name": "Promacta",
+        "generic_name": "Eltrombopag Olamine",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 235025898.44,
+        "total_claims": 16929,
+        "avg_spend_per_claim": 13883.034936
+      },
+      {
+        "id": "EPINEPHRINE",
+        "brand_name": "Epinephrine",
+        "generic_name": "Epinephrine",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 234376298.44,
+        "total_claims": 885557,
+        "avg_spend_per_claim": 264.66540092
+      },
+      {
+        "id": "ENTYVIO",
+        "brand_name": "Entyvio",
+        "generic_name": "Vedolizumab",
+        "year": 2023,
+        "tier": "specialty",
+        "total_spend": 232879133.19,
+        "total_claims": 35672,
+        "avg_spend_per_claim": 6528.3452901
+      },
+      {
+        "id": "EMFLAZA",
+        "brand_name": "Emflaza",
+        "generic_name": "Deflazacort",
+        "year": 2023,
+        "tier": "extreme_specialty",
+        "total_spend": 228391337.38,
+        "total_claims": 19973,
+        "avg_spend_per_claim": 11435.004125
+      },
+      {
+        "id": "GABAPENTIN",
+        "brand_name": "Gabapentin",
+        "generic_name": "Gabapentin",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 193122991.92,
+        "total_claims": 13484874,
+        "avg_spend_per_claim": 14.321453202
+      },
+      {
+        "id": "ATORVASTATIN CALCIUM",
+        "brand_name": "Atorvastatin Calcium",
+        "generic_name": "Atorvastatin Calcium",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 164501577.3,
+        "total_claims": 14453340,
+        "avg_spend_per_claim": 11.381561445
+      },
+      {
+        "id": "AMOXICILLIN",
+        "brand_name": "Amoxicillin",
+        "generic_name": "Amoxicillin",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 152555175.86,
+        "total_claims": 15377417,
+        "avg_spend_per_claim": 9.9207282901
+      },
+      {
+        "id": "IBUPROFEN",
+        "brand_name": "Ibuprofen",
+        "generic_name": "Ibuprofen",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 141350830.31,
+        "total_claims": 13900506,
+        "avg_spend_per_claim": 10.168754311
+      },
+      {
+        "id": "FLUTICASONE PROPIONATE*",
+        "brand_name": "Fluticasone Propionate*",
+        "generic_name": "Fluticasone Propionate",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 135578416.9,
+        "total_claims": 10297466,
+        "avg_spend_per_claim": 13.166192236
+      },
+      {
+        "id": "LEVOTHYROXINE SODIUM*",
+        "brand_name": "Levothyroxine Sodium*",
+        "generic_name": "Levothyroxine Sodium",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 116664975.67,
+        "total_claims": 8729409,
+        "avg_spend_per_claim": 13.364590394
+      },
+      {
+        "id": "SERTRALINE HCL",
+        "brand_name": "Sertraline HCl",
+        "generic_name": "Sertraline HCl",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 110187140.75,
+        "total_claims": 10031070,
+        "avg_spend_per_claim": 10.984584969
+      },
+      {
+        "id": "OMEPRAZOLE",
+        "brand_name": "Omeprazole",
+        "generic_name": "Omeprazole",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 98853344.11,
+        "total_claims": 10476918,
+        "avg_spend_per_claim": 9.4353457868
+      },
+      {
+        "id": "TRAZODONE HCL",
+        "brand_name": "Trazodone HCl",
+        "generic_name": "Trazodone HCl",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 85215019.37,
+        "total_claims": 8203864,
+        "avg_spend_per_claim": 10.387180891
+      },
+      {
+        "id": "LISINOPRIL",
+        "brand_name": "Lisinopril",
+        "generic_name": "Lisinopril",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 81601866.53,
+        "total_claims": 9206141,
+        "avg_spend_per_claim": 8.8638514802
+      },
+      {
+        "id": "AMLODIPINE BESYLATE",
+        "brand_name": "Amlodipine Besylate",
+        "generic_name": "Amlodipine Besylate",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 80913053.22,
+        "total_claims": 9506160,
+        "avg_spend_per_claim": 8.5116443674
+      },
+      {
+        "id": "METFORMIN HCL",
+        "brand_name": "Metformin HCl",
+        "generic_name": "Metformin HCl",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 79445841.94,
+        "total_claims": 8252369,
+        "avg_spend_per_claim": 9.6270346055
+      },
+      {
+        "id": "MONTELUKAST SODIUM",
+        "brand_name": "Montelukast Sodium",
+        "generic_name": "Montelukast Sodium",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 77583421.09,
+        "total_claims": 7319555,
+        "avg_spend_per_claim": 10.599472385
+      },
+      {
+        "id": "VITAMIN D2",
+        "brand_name": "Vitamin D2",
+        "generic_name": "Ergocalciferol (Vitamin D2)",
+        "year": 2023,
+        "tier": "generic",
+        "total_spend": 57798577.3,
+        "total_claims": 8273334,
+        "avg_spend_per_claim": 6.9861288448
+      }
+    ]
+  }
+}
